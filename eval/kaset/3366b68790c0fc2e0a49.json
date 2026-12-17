@@ -1,0 +1,27 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "kullanim": {
+  "prompt_tokens": 5556,
+  "completion_tokens": 1315,
+  "total_tokens": 6871,
+  "cost": 0.00033763,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00033763,
+   "upstream_inference_prompt_cost": 0.00016668,
+   "upstream_inference_completions_cost": 0.00017095
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "icerik": "{\n  \"maddeler\": [\n    {\n      \"madde_id\": \"M9\",\n      \"kategori\": \"uyusmazlik_ve_delil\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"herhangi bir itiraz ve defi ileri sürmeyeceğini şimdiden beyan ve taahhüt etmektedir.\",\n      \"aciklama\": \"Kullanıcı, sözleşmedeki haksız veya zararlı maddelere karşı gelecekte herhangi bir hukuki itirazda bulunma hakkını şimdiden kaybediyor. Bu madde, tüketici haklarının kullanımını engellemeye yönelik ağır bir kısıtlamadır.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M27\",\n      \"kategori\": \"hesap_kapatma_fesih\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"kullanıcı erişimini neden belirtmeksizin ve uyarmaksızın, erteleme, sınırlama ve yok etme hakkına sahiptir.\",\n      \"aciklama\": \"Şirket, kullanıcı hesabını veya erişimini hiçbir gerekçe göstermeden ve uyarıda bulunmadan tamamen kapatabilir. Bu durum, kullanıcının hizmetten ani ve kontrolsüz şekilde mahrum kalmasına neden olur.\",\n      \"guven\": 0.98\n    },\n    {\n      \"madde_id\": \"M28\",\n      \"kategori\": \"hesap_kapatma_fesih\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"hiçbir açıklama yapmaksızın üyeliklerini sonlandırma veya dondurma hakkına sahiptir.\",\n      \"aciklama\": \"Hatalı bilgi verildiği veya kurallara aykırılık olduğu iddiasıyla şirket, hesapları gerekçe göstermeden askıya alabilir veya silebilir. Kullanıcının bu duruma itiraz etmesi zordur.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M29\",\n      \"kategori\": \"sorumluluk_sinirlama\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"doğrudan, dolaylı veya arızi zararlar... dr.com.tr’nin ... kullanılmasından kaynaklanabilecek zararlar için sorumlu tutulamaz.\",\n      \"aciklama\": \"Şirket, platformun kullanımı sonucu oluşan tüm zararlardan (veri kaybı, virüs bulaşması vb.) sorumlu olmadığını ilan ediyor. Tüketicinin uğrayacağı maddi veya manevi zararlar tazmin edilmeyebilir.\",\n      \"guven\": 0.90\n    },\n    {\n      \"madde_id\": \"M30\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"neden göstermeden reddetme, geciktirme, geç yayına alma, yayınlamama veya yayından kaldırma hakkına sahiptir.\",\n      \"aciklama\": \"Şirket, kullanıcıların gönderdiği içerikleri veya mesajları ne sebeple olursa olsun tek taraflı olarak yayınlayabilir veya silebilir. İçerik özgürlüğü ve iletişim güvenliği riske girer.\",\n      \"guven\": 0.90\n    },\n    {\n      \"madde_id\": \"M35\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"dilediği zaman dr.com.tr Platformlarında yer alan ve ilan edilen fiyatları güncelleyebilir, değiştirebilir.\",\n      \"aciklama\": \"Şirket, ilan edilen fiyatları istediği zaman değiştirme yetkisini saklı tutuyor. Bu durum, özellikle sipariş öncesi görülen fiyatlarla ödemede karşılaşılacak fiyat arasındaki farklarda tüketicinin aleyhine çalışabilir.\",\n      \"guven\": 0.85\n    },\n    {\n      \"madde_id\": \"M41\",\n      \"kategori\": \"veri_paylasimi_ve_aktarim\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"İlerleyen dönemlerde Üye’lere olan faydalarını artırmak amacıyla, ilgi alanları, aile ile ilgili bilgiler gibi ek bilgileriniz de alınabilecektir.\",\n      \"aciklama\": \"Şirket, ileride kullanıcıdan henüz talep etmediği hassas kişisel verileri (ailenin bilgileri, ilgi alanları vb.) toplayabileceğini belirtiyor. Bu genişletilmiş veri toplama izni belirsizdir.\",\n      \"guven\": 0.80\n    },\n    {\n      \"madde_id\": \"M42\",\n      \"kategori\": \"veri_paylasimi_ve_aktarim\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"yurt içine veya yurt dışına aktarılması, transferi ve sair suretler ile işlenecek olup...\",\n      \"aciklama\": \"Kişisel verilerin yurt dışına aktarılabileceği açıkça belirtilmiş. Yurt dışı veri transferlerinde Türk mevzuatı kadar güçlü koruma sağlanamayabilir.\",\n      \"guven\": 0.95\n    }\n  ],\n  \"enjeksiyon_suphesi\": [],\n  \"sayfa_turu\": \"uyelik\",\n  \"genel_not\": \"Sözleşme, şirketin tek taraflı değişiklik yapma, hesabı gerekçesiz kapatma ve sorumluluğu tamamen reddetme yetkilerini geniş çapta tanımlarken, kullanıcının itiraz hakkını kısıtlamaktadır.\"\n}"
+}

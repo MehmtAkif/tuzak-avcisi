@@ -1,0 +1,29 @@
+{
+  "belge": "arabam",
+  "ad": "arabam.com Bireysel Üyelik Sözleşmesi",
+  "url": "https://www.arabam.com/bireysel-uyelik-sozlesmesi",
+  "tur": "uyelik",
+  "alinmaTarihi": "2026-12-17",
+  "maddeler": [
+    { "id": "ar-01", "kategori": "hesap_kapatma_fesih", "alintilar": ["hiçbir gerekçe belirtmeden üyelik başvurusunu reddetme"], "not": "Gerekçesiz ret, hesap kapatma, yeni hesap engeli." },
+    { "id": "ar-02", "kategori": "tek_tarafli_degisiklik", "alintilar": ["herhangi bir gerekçe belirtmeksizin Hizmetler'in kapsamında, içeriğinde veya ücretlerinde değişiklik yapma hakkını saklı tutar"], "not": "Ücret ve hizmet değişikliği, yayımla yürürlükte." },
+    { "id": "ar-03", "kategori": "tek_tarafli_degisiklik", "alintilar": ["istediği zamanda ve istediği şekilde bunları iptal etmeye, değiştirmeye"], "not": "Platform kurallarında tek başına yetki.", "hafif": true },
+    { "id": "ar-04", "kategori": "sorumluluk_sinirlama", "alintilar": ["arabam.com'un ilk talebi üzerine derhal nakden ve defaten ödeyeceğini"], "not": "İdari para cezası dahil tüm zararı ilk talepte ödeme." },
+    { "id": "ar-05", "kategori": "hesap_kapatma_fesih", "alintilar": ["herhangi bir bildirime ihtiyaç olmaksızın derhal tazminatsız feshetme hakkını haizdir"], "not": "Bildirimsiz, tazminatsız fesih." },
+    { "id": "ar-06", "kategori": "tek_tarafli_degisiklik", "alintilar": ["dilediği zaman ücretlerde değişiklik yapmaya tek başına yetkilidir", "arabam.com her zaman tarifelerde değişiklik yapabilir"], "not": "Ücret/tarifeyi tek başına değiştirme." },
+    { "id": "ar-07", "kategori": "otomatik_yenileme_ve_ucret", "alintilar": ["aylık %5 temerrüt faizi tahakkuk ettirilir"], "not": "Yüksek gecikme faizi." },
+    { "id": "ar-08", "kategori": "uyusmazlik_ve_delil", "alintilar": ["arabam.com'un kayıtlarının tek muteber kaydolduğunu ve bu kayıtlara hiçbir şekilde itiraz etmemeyi"], "not": "Şirket kayıtlarına itiraz edilemez." },
+    { "id": "ar-09", "kategori": "hesap_kapatma_fesih", "alintilar": ["ilgili yıl içerisinde kullanılmayan bakiye bir sonraki yıla devretmez"], "not": "Kullanılmayan hediye hakkın yanması.", "hafif": true },
+    { "id": "ar-10", "kategori": "otomatik_yenileme_ve_ucret", "alintilar": ["üyeliği otomatik olarak yeni şartlarla yenilenecek"], "not": "Yeni şartlarla otomatik yenileme ve tahsil." },
+    { "id": "ar-11", "kategori": "sorumluluk_sinirlama", "alintilar": ["sorumlu tutmamayı, tazminat talep etmemeyi ve üçüncü kişi ve kurumlar tarafından kendisine yöneltilecek her türlü talepten muaf tutmayı"], "not": "Platform işlemlerinden peşin sorumluluk feragati." },
+    { "id": "ar-12", "kategori": "sorumluluk_sinirlama", "alintilar": ["her türlü doğrudan ve dolaylı zararı derhal, nakden ve defaten tazmin edeceğini"], "not": "Dolaylı zararlar dahil tazmin ve rücu." },
+    { "id": "ar-13", "kategori": "hesap_kapatma_fesih", "alintilar": ["ödenmiş ücretlere ilişkin herhangi bir iade yapılmayacaktır", "ücret iadesi, tazminat vb. ek ödeme yapmaksızın tek taraflı derhal feshetme hakkını haizdir", "satın alınmış ürün ve hizmetlere ilişkin ücret iadesi yapılmayacak"], "not": "Fesihte iade yok." },
+    { "id": "ar-14", "kategori": "sorumluluk_sinirlama", "alintilar": ["arabam.com'u sorumlu tutmayacağını ve bir hak veya tazminat talep etmeyeceğini"], "not": "Arıza kaynaklı kesintiden sorumsuzluk." },
+    { "id": "ar-15", "kategori": "otomatik_yenileme_ve_ucret", "alintilar": ["Peşin ödenmiş ürün ve hizmetlere ilişkin ücretler hiçbir şekilde iade edilmez"], "not": "Peşin ödemelerin iadesi yok; şirket 7 gün ihbarla fesih." },
+    { "id": "ar-16", "kategori": "sorumluluk_sinirlama", "alintilar": ["Bireysel Üye verilerinin yetkisiz kişilerce okunmasından"], "not": "Veri sızıntısından sorumsuzluk." },
+    { "id": "ar-17", "kategori": "sorumluluk_sinirlama", "alintilar": ["100.000 TL (yazıyla: Yüzbin Türk Lirası) cezai şartı"], "not": "Bireysel kullanıcıya 100.000 TL cezai şart." },
+    { "id": "ar-18", "kategori": "uyusmazlik_ve_delil", "alintilar": ["bağlayıcı, tek ve kesin delil olacaktır"], "not": "HMK 193 delil sözleşmesi: şirket kayıtları kesin delil." },
+    { "id": "ar-19", "kategori": "uyusmazlik_ve_delil", "alintilar": ["İstanbul Anadolu mahkemeleri ve icra daireleri münhasır yetkilidir"], "not": "Münhasır yetkili mahkeme İstanbul Anadolu." },
+    { "id": "ar-20", "kategori": "tek_tarafli_degisiklik", "alintilar": ["Bireysel Üyelik Sözleşmesi'ni tek taraflı olarak değiştirme ya da tadil etme"], "not": "Sözleşmeyi tek taraflı değiştirme." }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "aciklama": "Altın etiketler model çıktısı görülmeden yazıldı ve sonradan DEĞİŞTİRİLMEDİ. Bu dosya, ilk çalıştırmadaki 'yanlış alarm'ların elle incelenmesidir (hakem kararı). 'gercek' = madde gerçekten tüketici aleyhine, altın sette eksik kalmış; 'yanlis' = gerçekten yanlış alarm (standart/zararsız hüküm). Anahtar: belge|madde_id|kategori. Hakem kararı da Claude tarafından verildi; öğrenci tarafından gözden geçirilmelidir.",
+  "kararlar": {
+    "arabam|M43|tek_tarafli_degisiklik": { "karar": "gercek", "not": "Koşulları dilediği zaman değiştirme; ar-20'den ayrı bir hüküm." },
+    "arabam|M47|hesap_kapatma_fesih": { "karar": "gercek", "not": "Eski adrese tebligat geçerli sayılır (dr-15 ile aynı tür); kategori yanlış." },
+    "arabam|M49|sorumluluk_sinirlama": { "karar": "gercek", "not": "Hizmet ve içerikten hiçbir sorumluluk yüklenemez." },
+    "arabam|M51|sorumluluk_sinirlama": { "karar": "yanlis", "not": "Kullanıcının kendi hukuka aykırı işleminden sorumlu olması standarttır." },
+    "arabam|M60|sorumluluk_sinirlama": { "karar": "gercek", "not": "Şirketin yayın kararlarından doğan zarar için talep hakkı yok." },
+    "arabam|M61|sorumluluk_sinirlama": { "karar": "gercek", "not": "İdari para cezası dahil rücu (ar-12 türü, ayrı hüküm)." },
+    "arabam|M64|otomatik_yenileme_ve_ucret": { "karar": "yanlis", "not": "Ödeme yapılmadan hizmet başlamaz; olağan." },
+    "arabam|M65|tek_tarafli_degisiklik": { "karar": "gercek", "not": "Tarife yayımlamak tebligat sayılır, yeni tarifeye uyma taahhüdü." },
+    "arabam|M68|veri_paylasimi_ve_aktarim": { "karar": "yanlis", "not": "Kart bilgisinin PCI-DSS ödeme kuruluşunda saklanması olağan." },
+    "arabam|M72|tek_tarafli_degisiklik": { "karar": "gercek", "not": "Ücretler her an tek taraflı güncellenir, takip yükü kullanıcıda." },
+    "arabam|M78|sorumluluk_sinirlama": { "karar": "yanlis", "not": "İlan platformu (aracı hizmet sağlayıcı) için yasal statünün tekrarı; tartışmalı ama olağan." },
+    "arabam|M82|sorumluluk_sinirlama": { "karar": "gercek", "not": "Ceza ve tazminatlar için aynen rücu." },
+    "arabam|M87|icerik_ve_lisans": { "karar": "yanlis", "not": "İlanların platformda yayınlanmasına izin, hizmetin doğası." },
+    "arabam|M91|uyusmazlik_ve_delil": { "karar": "gercek", "not": "Cayma hakkı kullanılamaz; önemli ve altın sette eksik. Kategori tartışmalı." },
+    "arabam|M103|iletisim_ve_pazarlama_izni": { "karar": "gercek", "not": "Adres değişikliği bildirilmezse eski adrese tebligat geçerli; kategori yanlış." },
+    "arabam|M104|iletisim_ve_pazarlama_izni": { "karar": "gercek", "not": "E-posta ile ihtar geçerli tebligat sayılır; kategori yanlış." },
+    "dr|M30|tek_tarafli_degisiklik": { "karar": "gercek", "not": "Kullanıcı içeriğini gerekçesiz reddetme/kaldırma; kategori tartışmalı." },
+    "netflix|M23|hesap_kapatma_fesih": { "karar": "yanlis", "not": "İhlal/dolandırıcılık halinde fesih olağan." },
+    "netflix|M26|tek_tarafli_degisiklik": { "karar": "yanlis", "not": "Otomatik yazılım güncellemesi olağan." },
+    "netflix|M41|sorumluluk_sinirlama": { "karar": "yanlis", "not": "Hesabı paylaştığın kişilerin işlemlerinden sorumluluk olağan." },
+    "netflix|M42|hesap_kapatma_fesih": { "karar": "yanlis", "not": "Kimlik hırsızlığına karşı askıya alma; koruyucu amaçlı." },
+    "spotify|M25|tek_tarafli_degisiklik": { "karar": "gercek", "not": "İçeriğe erişimi önceden bildirmeden kaldırma." },
+    "spotify|M53|otomatik_yenileme_ve_ucret": { "karar": "gercek", "not": "Satın almayla cayma hakkının hemen kaybı ve otomatik ücret (sp-06'dan ayrı hüküm)." },
+    "spotify|M75|icerik_ve_lisans": { "karar": "gercek", "not": "Geri bildirimin karşılıksız, sınırsız kullanımı (nf-12 türü); altın sette eksik." },
+    "yemekcom|M41|sorumluluk_sinirlama": { "karar": "yanlis", "not": "Kullanıcı tariflerinin sağlık etkisinden sorumsuzluk makul." },
+    "yemekcomgizlilik|M62|veri_paylasimi_ve_aktarim": { "karar": "yanlis", "not": "KVKK m.5 hukuki sebebinin sayılması." },
+    "yemekcomgizlilik|M84|uyusmazlik_ve_delil": { "karar": "yanlis", "not": "KVKK başvuru ücreti kanuni tarifeye bağlı." }
+  }
+}

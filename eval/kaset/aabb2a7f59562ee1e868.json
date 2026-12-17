@@ -1,0 +1,27 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "kullanim": {
+  "prompt_tokens": 5035,
+  "completion_tokens": 1476,
+  "total_tokens": 6511,
+  "cost": 0.00034293,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00034293,
+   "upstream_inference_prompt_cost": 0.00015105,
+   "upstream_inference_completions_cost": 0.00019188
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "icerik": "{\n  \"maddeler\": [\n    {\n      \"madde_id\": \"M104\",\n      \"kategori\": \"sorumluluk_sinirlama\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"(Tazmin) Spotify'ın maruz kaldığı, aşağıdakilerden kaynaklanan veya bunlarla bağlantılı olan ve makul olarak öngörülebilir her türlü zarar, kayıp ve makul masraf (makul avukatlık ücretleri ve masrafları da dahil) karşısında Spotify'ı tazmin etmeyi ve beri kılmayı kabul edersiniz:\",\n      \"aciklama\": \"Spotify'a karşı açılan davalar veya ihlaller nedeniyle şirketin uğradığı tüm zararlardan ve avukatlık ücretlerinden senin sorumlu olacağını kabul ediyorsun. Bu madde, hukuki süreçlerde yüksek mali risk oluşturur.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M120\",\n      \"kategori\": \"uyusmazlik_ve_delil\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"(6.2 TOPLU DAVA FERAGATİ) GEÇERLİ KANUNLARIN İZİN VERDİĞİ DURUMLARDA SİZ VE SPOTIFY, BİRBİRİNİZE KARŞI HERHANGİ BİR TOPLU YA DA TEMSİLİ GİBİ GÖRÜNEN DAVADA BİR DAVACI YA DA TOPLU DAVA TARAFI OLARAK DEĞİL, YALNIZCA KENDİ SIFATINIZLA İDDİADA BULUNABİLECEĞİNİZİ KABUL EDERSİNİZ.\",\n      \"aciklama\": \"Toplu dava açma hakkından feragat ediyorsun; yani binlerce kullanıcının yaşadığı aynı sorundan dolayı tek başına veya başkalarıyla birleşerek dava açamazsın. Bu, hak kaybını zorlaştırır.\",\n      \"guven\": 0.98\n    },\n    {\n      \"madde_id\": \"M123\",\n      \"kategori\": \"uyusmazlik_ve_delil\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Siz ve Spotify, bu Sözleşmeler ile veya Hizmet'in bir kullanıcısı olarak Spotify ile aranızdaki ilişkiyle herhangi bir şekilde bağlantılı ya da ilişkili olarak Spotify ile aranızda oluşan her türlü anlaşmazlığın... zorunlu bağlayıcı bireysel tahkim ile çözümleneceğini kabul edesiniz.\",\n      \"aciklama\": \"Herhangi bir uyuşmazlıkta mahkemeye gitmek yerine zorunlu tahlime (hakemliğe) gideceksiniz. Mahkemede hakim veya jüri yoktur ve kararlar sınırlı şekilde denetlenebilir.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M128\",\n      \"kategori\": \"uyusmazlik_ve_delil\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Tüm tahrimler, iddiada bulunan tarafın iddiaya yol açan eylemi, ihmali ya da kusuru ilk öğrendiği ya da makul olarak öğrenmiş olması gereken tarihten itibaren BİR (1) YIL içinde bir talep gönderilerek başlatılmalıdır\",\n      \"aciklama\": \"Sorunu fark ettikten sonra sadece 1 yılın var. Bu süre içinde tahribata başvurursan hakkını kaybedersin. Normal dava sürelerinden çok daha kısadır.\",\n      \"guven\": 0.90\n    },\n    {\n      \"madde_id\": \"M132\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Spotify bu tahrim hükmünde gelecekte herhangi bir değişiklik... yaparsa 30 gün içinde Spotify'ın Bildirim adresine yazılı bir bildirim göndererek söz konusu değişikliğe itiraz edebilirsiniz. Bu durumda, Spotify'daki hesabınız derhal sonlandırılır\",\n      \"aciklama\": \"Tahrib kuralı değişirse itiraz etmek için 30 günün var ama itiraz edersen hesabın hemen kapatılıyor. Değişikliği kabul etmemek hesabın son bulması anlamına gelir.\",\n      \"guven\": 0.90\n    },\n    {\n      \"madde_id\": \"M135\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Bu Şartlar'da yapılacak herhangi bir değişiklik sonrasında Spotify Hizmeti'ni kullanmanız, bu değişiklikleri kabul ettiğiniz anlamına gelir.\",\n      \"aciklama\": \"Şartlarda yapılan değişiklikleri açıkça onaylamasan bile hizmete devam etmen, yeni kuralları kabul ettiğin sayılır. Pasif kullanım, sözleşme değişikliğini onaylamak demektir.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M141\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Devir ve Temlik Spotify, Şartlar'ı ve Şartlar'daki haklarından herhangi birini tamamen ya da kısmen devir ve temlik edebilir ve Spotify, Şartlar kapsamındaki yükümlülüklerinden herhangi birini devredebilir. Siz Şartlar'ı hiçbir bir üçüncü tarafa tamamen ya da kısmen devir ve temlik edemez...\",\n      \"aciklama\": \"Spotify sözleşmeyi ve yükümlülüklerini başkasına devredebilirken, sen bunu yapamazsın. Şirketin ortaklığı veya satışı durumunda hakların ve yükümlülüklerin başka bir şirkete geçmesi mümkündür.\",\n      \"guven\": 0.95\n    }\n  ],\n  \"enjeksiyon_suphesi\": [],\n  \"sayfa_turu\": \"kullanim_kosullari\",\n  \"genel_not\": \"Metin, kullanıcıyı toplu davadan men eden, zorunlu bireysel tahribi öngören ve şirketin sözleşmeyi tek taraflı değiştirip devredebileceği ağır yükümlülükler içermektedir.\"\n}"
+}

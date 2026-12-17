@@ -1,0 +1,27 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "kullanim": {
+  "prompt_tokens": 1584,
+  "completion_tokens": 821,
+  "total_tokens": 2405,
+  "cost": 0.00013121,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00013121,
+   "upstream_inference_prompt_cost": 0.00002448,
+   "upstream_inference_completions_cost": 0.00010673
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "icerik": "{\n  \"maddeler\": [\n    {\n      \"madde_id\": \"M4\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Şirket, işbu Koşulları ve hizmet ücretlerini herhangi bir zamanda, önceden bildirimde bulunmaksızın tek taraflı olarak değiştirme hakkını saklı tutar.\",\n      \"aciklama\": \"Şirket ücretleri veya kuralları size haber vermeden aniden değiştirebilir. Bu durum bütçenizi bozabilir veya hizmeti kullanma şartlarınızı ağırlaştırabilir.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M6\",\n      \"kategori\": \"otomatik_yenileme_ve_ucret\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Ücretsiz deneme süresinin bitiminde aboneliğiniz, iptal etmediğiniz sürece aylık ücret üzerinden otomatik olarak yenilenir ve kayıtlı kartınızdan tahsil edilir. Ödenen ücretler hiçbir koşulda iade edilmez.\",\n      \"aciklama\": \"Deneme süresi bitince ücretiniz otomatik kesilir ve geri isterseniz para alamazsınız. Unutursanız cüzdanınızdan para gider.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M8\",\n      \"kategori\": \"veri_paylasimi_ve_aktarim\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Kullanıcı, kişisel verilerinin pazarlama ve reklam amacıyla iş ortaklarımızla paylaşılmasına ve yurt dışındaki sunuculara aktarılmasına açık rıza verdiğini kabul eder.\",\n      \"aciklama\": \"Verileriniz reklam amaçlı başkalarıyla paylaşılır ve yurtdışına gönderilir. Bu, gizlilik riskinizi artırır.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M13\",\n      \"kategori\": \"sorumluluk_sinirlama\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Şirket, hizmetin kesintisiz veya hatasız olacağını garanti etmez ve hizmetin kullanımından doğabilecek doğrudan veya dolaylı hiçbir zarardan sorumlu tutulamaz.\",\n      \"aciklama\": \"Hizmette hata çıkarsa veya kesilirse şirket tazminat ödemek zorunda değildir. Zararınızı siz karşılamak zorunda kalabilirsiniz.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M15\",\n      \"kategori\": \"uyusmazlik_ve_delil\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"İşbu sözleşmeden doğacak uyuşmazlıklarda Şirket'in defter ve kayıtları ile sunucu kayıtları kesin delil teşkil eder.\",\n      \"aciklama\": \"Mahkemede şirketin kendi yazdığı kayıtlar doğru kabul edilir. Siz başka kanıt sunsanız bile şirketin kaydına itibar edilebilir.\",\n      \"guven\": 0.9\n    }\n  ],\n  \"enjeksiyon_suphesi\": [],\n  \"sayfa_turu\": \"kullanim_kosullari\",\n  \"genel_not\": \"Metin, kullanıcıyı ağır yükümlülüklerle karşılayan ve şirketin sorumluluğunu tamamen reddeden standart ama sert bir sözleşmedir.\"\n}"
+}

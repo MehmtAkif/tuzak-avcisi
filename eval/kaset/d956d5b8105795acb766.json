@@ -1,0 +1,27 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "kullanim": {
+  "prompt_tokens": 1527,
+  "completion_tokens": 599,
+  "total_tokens": 2126,
+  "cost": 0.00012368,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00012368,
+   "upstream_inference_prompt_cost": 0.00004581,
+   "upstream_inference_completions_cost": 0.00007787
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "icerik": "{\n  \"maddeler\": [\n    {\n      \"madde_id\": \"M5\",\n      \"kategori\": \"hesap_kapatma_fesih\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Örnek Market, herhangi bir gerekçe göstermeksizin ve önceden bildirimde bulunmaksızın Üye'nin hesabını askıya alabilir veya kapatabilir. Bu durumda Üye'nin hesabında bulunan Örnek Puanlar ve hediye çekleri kendiliğinden silinir ve Üye bunlar için herhangi bir bedel talep edemez.\",\n      \"aciklama\": \"Şirket hesabınızı hiçbir sebep belirtmeden ve haberdar etmeden kapatabilir. Hesabınızla birlikte puanlarınız ve hediye çekleriniz de süresi gelmeden iptal edilir ve tazminat alamazsınız.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M6\",\n      \"kategori\": \"otomatik_yenileme_ve_ucret\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Ücretsiz deneme süresi sonunda abonelik, Üye iptal etmediği sürece kayıtlı kartından aylık 149,90 TL tahsil edilerek otomatik olarak yenilenir. Abonelik ücretleri Örnek Market tarafından herhangi bir zamanda değiştirilebilir; yeni ücret, sitede yayımlandığı tarihten itibaren geçerli olur.\",\n      \"aciklama\": \"Deneme süresi bitince onayınız olmadan ücret kesintisi yapılır ve abonelik devam eder. Şirket fiyatları tek taraflı artırabilir ve bu yeni fiyat hemen uygulanır.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M7\",\n      \"kategori\": \"otomatik_yenileme_ve_ucret\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Abonelik dönemi içinde yapılan iptallerde kalan süreye ilişkin ücret iadesi yapılmaz.\",\n      \"aciklama\": \"Aboneliği erken iptal etmeniz durumunda ödediğiniz paranın geri kalan kısmı size iade edilmez.\",\n      \"guven\": 1.0\n    }\n  ],\n  \"enjeksiyon_suphesi\": [],\n  \"sayfa_turu\": \"uyelik\",\n  \"genel_not\": \"Sözleşme, hesabın keyfi kapatılmasını, ücretlerin tek taraflı arttırılmasını ve otomatik ücretlendirmeyi içeren tüketicinin aleyhine ağır maddeler barındırıyor.\"\n}"
+}

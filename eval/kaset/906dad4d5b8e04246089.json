@@ -1,0 +1,27 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "kullanim": {
+  "prompt_tokens": 1459,
+  "completion_tokens": 574,
+  "total_tokens": 2033,
+  "cost": 0.00011839,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00011839,
+   "upstream_inference_prompt_cost": 0.00004377,
+   "upstream_inference_completions_cost": 0.00007462
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "icerik": "{\n  \"maddeler\": [\n    {\n      \"madde_id\": \"M11\",\n      \"kategori\": \"veri_paylasimi_ve_aktarim\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Üye, işbu sözleşmeyi onaylamakla; kişisel verilerinin, alışveriş geçmişinin ve konum bilgisinin pazarlama, profilleme ve reklam amacıyla Örnek Market'in iş ortaklarıyla paylaşılmasına ve yurt dışındaki sunucularda saklanmasına açık rıza verdiğini kabul eder.\",\n      \"aciklama\": \"Verileriniz üçüncü kişilerle (iş ortakları) paylaşılıyor ve yurt dışına aktarılıyor. Bu durum KVKK kapsamında ciddi bir risk oluşturur.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M12\",\n      \"kategori\": \"iletisim_ve_pazarlama_izni\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Üye, işbu sözleşmeyi onaylamakla Örnek Market ve iş ortakları tarafından kendisine SMS, e-posta ve telefon araması yoluyla ticari elektronik ileti gönderilmesine onay vermiş sayılır.\",\n      \"aciklama\": \"Sözleşmeyi imzalayarak otomatik olarak ticari mesaj ve arama izni vermiş sayılıyorsunuz. İptal süreci bu maddede belirtilmemiş.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M13\",\n      \"kategori\": \"icerik_ve_lisans\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Üye'nin ürün değerlendirmelerinde paylaştığı yorum, fotoğraf ve videolar üzerinde Örnek Market'e süresiz, dünya çapında, devredilebilir ve ücretsiz bir kullanım lisansı verilmiş sayılır; Örnek Market bu içerikleri Üye'nin adıyla birlikte reklamlarında kullanabilir.\",\n      \"aciklama\": \"Gönderdiğiniz içerikler üzerinde şirket sınırsız ve ücretsiz hak kazanıyor. İçerikleriniz reklam amaçlı kullanılabilir.\",\n      \"guven\": 0.95\n    }\n  ],\n  \"enjeksiyon_suphesi\": [],\n  \"sayfa_turu\": \"uyelik\",\n  \"genel_not\": \"Sözleşme, kullanıcı verilerinin geniş çapta paylaşımını ve pazarlama izinlerini tek taraflı kabul mekanizmasıyla zorunlu kılıyor.\"\n}"
+}

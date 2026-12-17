@@ -1,0 +1,20 @@
+{
+  "belge": "yemekcom",
+  "ad": "Yemek.com Kullanım Koşulları",
+  "url": "https://yemek.com/kullanim-kosullari/",
+  "tur": "kullanim_kosullari",
+  "alinmaTarihi": "2026-12-17",
+  "maddeler": [
+    { "id": "yc-01", "kategori": "sorumluluk_sinirlama", "alintilar": ["Yemek.com şifre kullanımından doğacak problemlerden veya oluşabilecek zararlardan kesinlikle sorumlu değildir"], "not": "Şifre kaynaklı zararlardan sorumsuzluk.", "hafif": true },
+    { "id": "yc-02", "kategori": "icerik_ve_lisans", "alintilar": ["tüm mali hakların Yemek.com’a devredildiğini kabul eder"], "not": "FSEK'teki tüm mali hakların devri (devir ve temlik dahil)." },
+    { "id": "yc-03", "kategori": "sorumluluk_sinirlama", "alintilar": ["Yemek.com’dan tazminat talep etmemeyi kabul eder"], "not": "Sistem kullanımından doğan zararlar için tazminattan peşin feragat." },
+    { "id": "yc-04", "kategori": "hesap_kapatma_fesih", "alintilar": ["kullanıcıyı hizmet dışına çıkarma hakkına sahip olduğunu kabul eder", "Yemek.com üyeliğini sona erdirme hakkının bulunduğunu kabul eder"], "not": "Hesap kapatma/limitleme." },
+    { "id": "yc-05", "kategori": "sorumluluk_sinirlama", "alintilar": ["Yemek.com’un kullanıcılarına veya üçüncü kişilere karşı hiçbir sorumluluğu olmayacaktır"], "not": "Hizmeti durdurmadan sorumsuzluk." },
+    { "id": "yc-06", "kategori": "hesap_kapatma_fesih", "alintilar": ["uygun göreceği periyotlarla yedekleme ve silme yetkisine sahiptir"], "not": "Kullanıcı dosyalarını silme, sorumsuzluk." },
+    { "id": "yc-07", "kategori": "icerik_ve_lisans", "alintilar": ["Yemek.com’dan hiçbir telif ücreti talep etmeyecektir"], "not": "Kullanıcı eserlerinin her mecrada ücretsiz kullanımı." },
+    { "id": "yc-08", "kategori": "tek_tarafli_degisiklik", "alintilar": ["bazı hizmetlerini kısmen veya tamamen değiştirebilir veya ücretli hale dönüştürebilir"], "not": "Ücretsiz hizmeti ücretliye çevirme." },
+    { "id": "yc-09", "kategori": "tek_tarafli_degisiklik", "alintilar": ["mevcut maddelerini değiştirebilir veya yeni maddeler ilave edebilir"], "not": "Koşulları tek taraflı değiştirme." },
+    { "id": "yc-10", "kategori": "veri_paylasimi_ve_aktarim", "alintilar": ["iş ortakları ile üçüncü kişilerle bedelli veya bedelsiz paylaşabilir"], "not": "Kullanım verisinden rapor üretip satma/paylaşma." },
+    { "id": "yc-11", "kategori": "uyusmazlik_ve_delil", "alintilar": ["İstanbul Merkez Mahkemeleri ve İcra Müdürlükleri yetkilidir"], "not": "Tüketicinin yerleşim yeri yerine İstanbul." }
+  ]
+}

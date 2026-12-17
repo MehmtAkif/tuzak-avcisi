@@ -1,0 +1,27 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "kullanim": {
+  "prompt_tokens": 3413,
+  "completion_tokens": 1323,
+  "total_tokens": 4736,
+  "cost": 0.00027438,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00027438,
+   "upstream_inference_prompt_cost": 0.00010239,
+   "upstream_inference_completions_cost": 0.00017199
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "icerik": "{\n  \"maddeler\": [\n    {\n      \"madde_id\": \"M41\",\n      \"kategori\": \"hesap_kapatma_fesih\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Netflix hesabında gerçekleşen tüm işlemlerin sorumluluğu sizdedir. Başkalarının hesaba erişmesine izin vererek ... onların hesapta gerçekleştirdikleri tüm değişikliklerden yükümlü olduğunuzu kabul edersiniz.\",\n      \"aciklama\": \"Hesabınıza başkası eriştiğinde veya şifreniz çalındığında, şirket size karşı hiçbir sorumluluk kabul etmez ve tüm maddi/manevi zararı kullanıcı üstlenir.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M42\",\n      \"kategori\": \"hesap_kapatma_fesih\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Sizi, Netflix'i veya ortaklarımızı kimlik hırsızlığı veya diğer hileli işlemlerden korumak için, hesabınızı sonlandırabilir veya hesabınızı askıya alabiliriz.\",\n      \"aciklama\": \"Şirket, hesabınızda şüpheli bir durum tespit ettiğinde (veya öyle sandığında) hesabınızı tek taraflı olarak askıya alabilir veya silebilir.\",\n      \"guven\": 0.9\n    },\n    {\n      \"madde_id\": \"M43\",\n      \"kategori\": \"sorumluluk_sinirlama\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Tarafımıza karşı tüm özel, dolaylı ya da bağlı hasarlardan feragat etmiş sayılırsınız.\",\n      \"aciklama\": \"Netflix'in hizmetindeki bir arıza veya hata nedeniyle uğrayacağınız dolaylı zararlar (örneğin iş kaybı) için tazminat talep hakkınızı kaybedersiniz.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M44\",\n      \"kategori\": \"uyusmazlik_ve_delil\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"NETFLIX VE SİZ, YALNIZCA BİREYSEL OLARAK BİRBİRİNİZE KARŞI TALEPTE BULUNABİLECEĞİNİZİ VE HERHANGİ BİR TOPLU YA DA TEMSİLÎ DAVANIN DAVACISI YA DA TOPLULUK ÜYESİ OLARAK TALEPTE BULUNAMAYACAĞINIZI KABUL ETMİŞ SAYILIRSINIZ.\",\n      \"aciklama\": \"Başka tüketicilerle birlikte toplu dava açma hakkınızı kullanamazsınız; sorunlarınızı yalnızca bireysel olarak çözmek zorundasınız.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M45\",\n      \"kategori\": \"uyusmazlik_ve_delil\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Bu Kullanım Koşulları, Hollanda kanunlarına tabidir ve yine Hollanda kanunları kapsamında yorumlanabilir.\",\n      \"aciklama\": \"Yaşadığınız ülkede değil, Hollanda hukuku geçerlidir. Bu, yasal süreçlerde yabancı hukuk kurallarına uyulmasını gerektirebilir.\",\n      \"guven\": 0.9\n    },\n    {\n      \"madde_id\": \"M47\",\n      \"kategori\": \"icerik_ve_lisans\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"bize gönderebileceğiniz herhangi bir iletişimde yer alan yorumları, bilgileri, fikirleri ... size herhangi bir ek tazminat vermeksizin ... dünya çapında ve süresiz olarak kullanmakta serbesttir.\",\n      \"aciklama\": \"Netflix'e gönderdiğiniz her türlü fikir veya geri bildirimin mülkiyet hakkı şirkete geçer; sizden ücret istemeden bunu özgürce kullanabilirler.\",\n      \"guven\": 0.9\n    },\n    {\n      \"madde_id\": \"M48\",\n      \"kategori\": \"veri_paylasimi_ve_aktarim\",\n      \"ciddiyet\": \"dusuk\",\n      \"alinti\": \"Bellí durumlarda, Müşteri Hizmetlerinin size en iyi şekilde yardımcı olabilmesi için, bilgisayarınıza tam erişim sahibi olmamızı sağlayan bir uzaktan erişim destek aracı kullanması gerekebilir.\",\n      \"aciklama\": \"Destek talebinizde, teknik ekip bilgisayarınıza uzaktan bağlanarak tam erişim elde edebilir.\",\n      \"guven\": 0.85\n    },\n    {\n      \"madde_id\": \"M50\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"dusuk\",\n      \"alinti\": \"Değişiklikleri kabul etmek istemiyorsanız değişiklikler yürürlüğe girmeden önce hesabınızı sonlandırabilirsiniz.\",\n      \"aciklama\": \"Koşullar değiştirildiğinde tek çıkış yolu hesabı kapatmaktır; bu madde değişikliğin tek taraflı yapıldığını ve onay mekanizmasının pasif olduğunu gösterir.\",\n      \"guven\": 0.9\n    }\n  ],\n  \"enjeksiyon_suphesi\": [],\n  \"sayfa_turu\": \"kullanim_kosullari\",\n  \"genel_not\": \"Metin, kullanıcı sorumluluklarını genişleten, toplu davaları engelleyen ve yabancı hukuka tabi olan standart ancak tüketici aleyhine ağır hükümler içeren kullanım koşullarıdır.\"\n}"
+}

@@ -1,0 +1,357 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "toplam": {
+  "altin": 85,
+  "cekirdekAltin": 76,
+  "tahmin": 94,
+  "yakalanan": 63,
+  "cekirdekYakalanan": 60,
+  "kategoriDogru": 56,
+  "kacirilan": 22,
+  "yanlisAlarm": 27,
+  "reddedilen": 6,
+  "gercekYanlisAlarm": 12,
+  "hakemsiz": 0,
+  "hakemKesinlik": 0.8723404255319149,
+  "duyarlilik": 0.7411764705882353,
+  "cekirdekDuyarlilik": 0.7894736842105263,
+  "kesinlik": 0.7127659574468085,
+  "redOrani": 0.06
+ },
+ "belgeler": [
+  {
+   "belge": "arabam",
+   "skor": 99,
+   "bant": "yuksek",
+   "sayi": {
+    "altin": 20,
+    "cekirdekAltin": 18,
+    "tahmin": 37,
+    "yakalanan": 19,
+    "cekirdekYakalanan": 18,
+    "kategoriDogru": 16,
+    "kacirilan": 1,
+    "yanlisAlarm": 16,
+    "duyarlilik": 0.95,
+    "cekirdekDuyarlilik": 1,
+    "kesinlik": 0.5675675675675675,
+    "gercekYanlisAlarm": 5,
+    "hakemsiz": 0
+   },
+   "kacirilan": [
+    "ar-03"
+   ],
+   "yanlisAlarm": [
+    {
+     "madde_id": "M43",
+     "kategori": "tek_tarafli_degisiklik",
+     "hakem": "gercek",
+     "alinti": "arabam.com'un işbu sözleşmede belirlenen koşul ve şartları dilediği zaman e-posta ile bildirim yaparak veya Platformda duyuru yayınlayarak değiştirme hakkı saklıdır... Değişikliklerden sonra Platform üzerinden Hizmetlere erişim sağlanması veya Hizmetlerden faydalanılması halinde bu değişiklikler kabul edilmiş sayılır."
+    },
+    {
+     "madde_id": "M47",
+     "kategori": "hesap_kapatma_fesih",
+     "hakem": "gercek",
+     "alinti": "Bireysel Üye bu bilgiler arasında yer alan adresinin geçerli tebligat adresi olduğunu, bu adreste meydana gelen herhangi bir değişikliği yazılı olarak arabam.com'a bildirmediği takdirde bu adrese gönderilecek tüm tebligatların geçerli olacağını kabul ve taahhüt eder."
+    },
+    {
+     "madde_id": "M49",
+     "kategori": "sorumluluk_sinirlama",
+     "hakem": "gercek",
+     "alinti": "Gerek hizmetin arzı ve gerekse üyelerin girdileri yönünden www.arabam.com'a hiçbir sorumluluk yüklenemez. ... arabam.com herhangi bir hukuki sorumluluk taşımaz."
+    },
+    {
+     "madde_id": "M51",
+     "kategori": "sorumluluk_sinirlama",
+     "hakem": "yanlis",
+     "alinti": "Platform’u kullanarak yaptığı işlemlerin ve üçüncü kişilerin haklarını ihlal etmesinin hukuki tüm sorumluluğu da tek başına Bireysel Üye'ye aittir."
+    },
+    {
+     "madde_id": "M60",
+     "kategori": "sorumluluk_sinirlama",
+     "hakem": "gercek",
+     "alinti": "Bireysel Üye, arabam.com'un ilan veya içeriğin yayımına yönelik herhangi bir kararı sebebiyle doğabilecek zararlardan herhangi bir şekilde sorumlu olmayacağını ve bu kapsamda kendisinin arabam.com'dan herhangi bir hukuki veya maddi talepte bulunmayacağını kabul, beyan ve taahhüt eder."
+    },
+    {
+     "madde_id": "M61",
+     "kategori": "sorumluluk_sinirlama",
+     "hakem": "gercek",
+     "alinti": "Bireysel Üyelerin yükümlülüklerine aykırı davranmaları sebebiyle arabam.com ve/veya üçüncü kişilerin uğrayabileceği her türlü zarar ve idari yaptırım/idari para cezasından ötürü arabam.com 'un üyelere rücu hakkı saklıdır."
+    },
+    {
+     "madde_id": "M64",
+     "kategori": "otomatik_yenileme_ve_ucret",
+     "hakem": "yanlis",
+     "alinti": "Bireysel Üye, Platformda belirtilen ücretli hizmetlerden yararlanabilmesi için söz konusu hizmet bedeline ilişkin arabam.com tarafından belirlenen ücreti arabam.com'a ödeyeceğini... kabul ve taahhüt eder."
+    },
+    {
+     "madde_id": "M65",
+     "kategori": "tek_tarafli_degisiklik",
+     "hakem": "gercek",
+     "alinti": "arabam.com'un internet, e-posta veya web sitesi yoluyla tarife yayınlaması, Bireysel Üye'ye yapılmış tebligat yerine geçecektir. Bireysel Üye, arabam.com tarafından bu tarifelerde değişiklik yapılması halinde yeni tarifelere uymayı kabul ve taahhüt etmiştir."
+    },
+    {
+     "madde_id": "M68",
+     "kategori": "veri_paylasimi_ve_aktarim",
+     "hakem": "yanlis",
+     "alinti": "Bu kapsamda Bireysel Üye; Kredi Kartı bilgilerinin arabam.com'un beraber çalıştığı ödeme sistemleri şirketinin MasterCard ve VISA tarafından PCI- DSS güvenlik standardını haiz altyapısında saklanacağını... paylaşmayı kabul eder."
+    },
+    {
+     "madde_id": "M72",
+     "kategori": "tek_tarafli_degisiklik",
+     "hakem": "gercek",
+     "alinti": "Bireysel Üye ilgili hizmet ve ürünlere ilişkin ücret ve detayların arabam.com tarafından herhangi bir zamanda, tek taraflı olarak güncellenebileceğinin bilincinde olup... düzenli biçimde takip etmelidir."
+    },
+    {
+     "madde_id": "M78",
+     "kategori": "sorumluluk_sinirlama",
+     "hakem": "yanlis",
+     "alinti": "arabam.com, Bireysel Üye'nin Platform üzerinden diğer üyelerle gireceği hukuki ilişkilere taraf değildir ve bunlara ilişkin hiçbir sorumluluğu yoktur. Sorumluluğun tamamen üyeye aittir."
+    },
+    {
+     "madde_id": "M82",
+     "kategori": "sorumluluk_sinirlama",
+     "hakem": "gercek",
+     "alinti": "Buna rağmen arabam.com, ödemek zorunda kalacağı adli/idari para cezaları ve/veya tazminatlar için Bireysel Üye'ye aynen rücu edebilecektir. arabam.com, Bireysel Üye ile diğer üyeler ve kullanıcılar arasındaki ilişkiler nedeniyle hiçbir şekilde sorumlu tutulamaz."
+    },
+    {
+     "madde_id": "M87",
+     "kategori": "icerik_ve_lisans",
+     "hakem": "yanlis",
+     "alinti": "Bireysel Üye, profilindeki ilanların arabam.com ve/veya çalışanları tarafından takip ve tespit edilmesine, bu ilanları arabam.com internet sitesinde yayınlamasına izin vermiştir."
+    },
+    {
+     "madde_id": "M91",
+     "kategori": "uyusmazlik_ve_delil",
+     "hakem": "gercek",
+     "alinti": "Bireysel Üye, Mesafeli Sözleşmeler Yönetmeliği'nin 15.maddesi uyarınca sayılan istisnalar içerisinde bulunması hasebiyle, işbu sözleşme kapsamında yapacağı ürün ve hizmet satın alımlarına ilişkin olarak sözleşmeden cayma hakkına sahip değildir."
+    },
+    {
+     "madde_id": "M103",
+     "kategori": "iletisim_ve_pazarlama_izni",
+     "hakem": "gercek",
+     "alinti": "Bireysel Üye, üyelik başvurusu sırasında verdiği adresinin geçerli tebligat adresi olduğunu, bu adreste meydana gelen herhangi bir değişikliği yazılı olarak arabam.com'a bildirmediği takdirde bu adrese gönderilecek tüm tebligatların geçerli olacağını kabul ve taahhüt eder."
+    },
+    {
+     "madde_id": "M104",
+     "kategori": "iletisim_ve_pazarlama_izni",
+     "hakem": "gercek",
+     "alinti": "arabam.com, yasal tebligat yollarının yanı sıra, işbu sözleşme kapsamında Bireysel Üye'ye yapacağı bildirim, ihbar ve ihtarları elektronik haberleşme kanallarıyla (e-mail vs.) Bireysel Üye'ye gönderebilir. Bu şekilde yapılan tebligatlar geçerli bir tebligatın tüm sonuçlarını doğurur."
+    }
+   ],
+   "belirsizlik": []
+  },
+  {
+   "belge": "dr",
+   "skor": 93,
+   "bant": "yuksek",
+   "sayi": {
+    "altin": 15,
+    "cekirdekAltin": 15,
+    "tahmin": 13,
+    "yakalanan": 11,
+    "cekirdekYakalanan": 11,
+    "kategoriDogru": 10,
+    "kacirilan": 4,
+    "yanlisAlarm": 1,
+    "duyarlilik": 0.7333333333333333,
+    "cekirdekDuyarlilik": 0.7333333333333333,
+    "kesinlik": 0.9230769230769231,
+    "gercekYanlisAlarm": 0,
+    "hakemsiz": 0
+   },
+   "kacirilan": [
+    "dr-02",
+    "dr-03",
+    "dr-04",
+    "dr-12"
+   ],
+   "yanlisAlarm": [
+    {
+     "madde_id": "M30",
+     "kategori": "tek_tarafli_degisiklik",
+     "hakem": "gercek",
+     "alinti": "neden göstermeden reddetme, geciktirme, geç yayına alma, yayınlamama veya yayından kaldırma hakkına sahiptir."
+    }
+   ],
+   "belirsizlik": []
+  },
+  {
+   "belge": "netflix",
+   "skor": 88,
+   "bant": "yuksek",
+   "sayi": {
+    "altin": 12,
+    "cekirdekAltin": 10,
+    "tahmin": 11,
+    "yakalanan": 7,
+    "cekirdekYakalanan": 7,
+    "kategoriDogru": 6,
+    "kacirilan": 5,
+    "yanlisAlarm": 4,
+    "duyarlilik": 0.5833333333333334,
+    "cekirdekDuyarlilik": 0.7,
+    "kesinlik": 0.6363636363636364,
+    "gercekYanlisAlarm": 4,
+    "hakemsiz": 0
+   },
+   "kacirilan": [
+    "nf-01",
+    "nf-03",
+    "nf-05",
+    "nf-07",
+    "nf-11"
+   ],
+   "yanlisAlarm": [
+    {
+     "madde_id": "M23",
+     "kategori": "hesap_kapatma_fesih",
+     "hakem": "yanlis",
+     "alinti": "Bu Kullanım Koşullarını ihlal etmeniz veya hizmeti yasadışı bir şekilde ya da dolandırıcılık amaçlı kullanmanız halinde, hizmetimizi kullanmanızı sonlandırabilir veya kısıtlayabiliriz."
+    },
+    {
+     "madde_id": "M26",
+     "kategori": "tek_tarafli_degisiklik",
+     "hakem": "yanlis",
+     "alinti": "Netflix yazılımının ve ilgili üçüncü taraf yazılımlarının güncellenmiş sürümlerini otomatik olarak edinebileceğinizi kabul etmiş sayılırsınız."
+    },
+    {
+     "madde_id": "M41",
+     "kategori": "sorumluluk_sinirlama",
+     "hakem": "yanlis",
+     "alinti": "Başkalarının hesaba erişmesine izin vererek... onların hesapta gerçekleştirdikleri tüm değişikliklerden yükümlü olduğunuzu kabul edersiniz."
+    },
+    {
+     "madde_id": "M42",
+     "kategori": "hesap_kapatma_fesih",
+     "hakem": "yanlis",
+     "alinti": "Sizi, Netflix'i veya ortaklarımızı kimlik hırsızlığı veya diğer hileli işlemlerden korumak için, hesabınızı sonlandırabilir veya hesabınızı askıya alabiliriz."
+    }
+   ],
+   "belirsizlik": []
+  },
+  {
+   "belge": "spotify",
+   "skor": 97,
+   "bant": "yuksek",
+   "sayi": {
+    "altin": 21,
+    "cekirdekAltin": 18,
+    "tahmin": 18,
+    "yakalanan": 14,
+    "cekirdekYakalanan": 12,
+    "kategoriDogru": 13,
+    "kacirilan": 7,
+    "yanlisAlarm": 3,
+    "duyarlilik": 0.6666666666666666,
+    "cekirdekDuyarlilik": 0.6666666666666666,
+    "kesinlik": 0.8333333333333334,
+    "gercekYanlisAlarm": 0,
+    "hakemsiz": 0
+   },
+   "kacirilan": [
+    "sp-03",
+    "sp-05",
+    "sp-07",
+    "sp-10",
+    "sp-13",
+    "sp-16",
+    "sp-19"
+   ],
+   "yanlisAlarm": [
+    {
+     "madde_id": "M25",
+     "kategori": "tek_tarafli_degisiklik",
+     "hakem": "gercek",
+     "alinti": "Spotify, Spotify Hizmeti ile herhangi bir belirli içeriği sunmakla yükümlü değildir ve Spotify ya da ilgili sahipler belirli şarkılara, videolara, podcast'lere, sesli kitaplara ve diğer İçerikler'e erişimi önceden bildirimde bulunmaksızın kaldırabilir."
+    },
+    {
+     "madde_id": "M53",
+     "kategori": "otomatik_yenileme_ve_ucret",
+     "hakem": "gercek",
+     "alinti": "Satın alma işleminizin hemen sonrasında tarafınıza hizmeti sağlayacağımızı, cayma hakkınızı kaybedeceğinizi ve Spotify'a siz iptal edene kadar her ay sizden otomatik olarak ücret tahsil etme yetkisi verdiğinizi açıkça onaylarsınız."
+    },
+    {
+     "madde_id": "M75",
+     "kategori": "icerik_ve_lisans",
+     "hakem": "gercek",
+     "alinti": "Spotify Hizmeti veya herhangi bir İçerik ile bağlantılı olarak geri bildirim, fikir veya öneri ('Geri Bildirim') sunmanız halinde ilgili Geri Bildirim gizli olmayacaktır ve Spotify bu Geri Bildirim'i sınırlama olmaksızın ve size ödeme yapmaksızın kullanabilir."
+    }
+   ],
+   "belirsizlik": []
+  },
+  {
+   "belge": "yemekcom",
+   "skor": 81,
+   "bant": "yuksek",
+   "sayi": {
+    "altin": 11,
+    "cekirdekAltin": 10,
+    "tahmin": 8,
+    "yakalanan": 7,
+    "cekirdekYakalanan": 7,
+    "kategoriDogru": 6,
+    "kacirilan": 4,
+    "yanlisAlarm": 1,
+    "duyarlilik": 0.6363636363636364,
+    "cekirdekDuyarlilik": 0.7,
+    "kesinlik": 0.875,
+    "gercekYanlisAlarm": 1,
+    "hakemsiz": 0
+   },
+   "kacirilan": [
+    "yc-01",
+    "yc-04",
+    "yc-08",
+    "yc-11"
+   ],
+   "yanlisAlarm": [
+    {
+     "madde_id": "M41",
+     "kategori": "sorumluluk_sinirlama",
+     "hakem": "yanlis",
+     "alinti": "Kullanıcılar tarafından yayımlanan tariflerin sağlık üzerinde yaratacağı etkiler bilinmemekte olup, bu tariflerin uygulanması sonucu ortaya çıkabilecek olan zararlardan Yemek.com sorumlu tutulamaz."
+    }
+   ],
+   "belirsizlik": []
+  },
+  {
+   "belge": "yemekcomgizlilik",
+   "skor": 58,
+   "bant": "orta",
+   "sayi": {
+    "altin": 6,
+    "cekirdekAltin": 5,
+    "tahmin": 7,
+    "yakalanan": 5,
+    "cekirdekYakalanan": 5,
+    "kategoriDogru": 5,
+    "kacirilan": 1,
+    "yanlisAlarm": 2,
+    "duyarlilik": 0.8333333333333334,
+    "cekirdekDuyarlilik": 1,
+    "kesinlik": 0.7142857142857143,
+    "gercekYanlisAlarm": 2,
+    "hakemsiz": 0
+   },
+   "kacirilan": [
+    "yg-05"
+   ],
+   "yanlisAlarm": [
+    {
+     "madde_id": "M62",
+     "kategori": "veri_paylasimi_ve_aktarim",
+     "hakem": "yanlis",
+     "alinti": "Temel hak ve özgürlüklerinize zarar vermemek kaydıyla, meşru menfaatlerimiz için zorunlu olması: II, III, IV, V"
+    },
+    {
+     "madde_id": "M84",
+     "kategori": "uyusmazlik_ve_delil",
+     "hakem": "yanlis",
+     "alinti": "Bununla birlikte taleplerinizin yerine getirilmesi nedeniyle ek bir maliyet doğması hâlinde Kişisel Verileri Koruma Kurulunca belirlenen tarifedeki ücretin talep edilebileceğini hatırlatmak isteriz."
+    }
+   ],
+   "belirsizlik": []
+  }
+ ]
+}

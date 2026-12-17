@@ -1,0 +1,27 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "kullanim": {
+  "prompt_tokens": 4791,
+  "completion_tokens": 1226,
+  "total_tokens": 6017,
+  "cost": 0.00030311,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00030311,
+   "upstream_inference_prompt_cost": 0.00014373,
+   "upstream_inference_completions_cost": 0.00015938
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "icerik": "{\n  \"maddeler\": [\n    {\n      \"madde_id\": \"M24\",\n      \"kategori\": \"veri_paylasimi_ve_aktarim\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"kullanıcı alışkanlıklarının tespit edilerek hedefleme, profilleme ve analizlerin yapılması, özelleştirilmiş içeriklerin sunulması, dijital pazarlama, hedefleme, yeniden pazarlama (on-site remarketing),reklam yapılması\",\n      \"aciklama\": \"Verileriniz sadece hizmet sunumu için değil, davranışsal profilleme ve reklam amaçlı da kullanılıyor. Bu durum gizlilik beklentinizi zayıflatır.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M62\",\n      \"kategori\": \"veri_paylasimi_ve_aktarim\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Temel hak ve özgürlüklerinize zarar vermemek kaydıyla, meşru menfaatlerimiz için zorunlu olması: II, III, IV, V\",\n      \"aciklama\": \"Şirket, rızanız olmasa bile kendi 'meşru menfaatleri' gerekçe göstererek verilerinizi işleyebilir. Bu madde geniş bir yorum payı tanır.\",\n      \"guven\": 0.9\n    },\n    {\n      \"madde_id\": \"M64\",\n      \"kategori\": \"veri_paylasimi_ve_aktarim\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Yemek.com tarafından toplanan kişisel verileriniz ... yurt içindeki iştiraklerimiz, hissedarlarımız, iş ortaklarımız, kanunen yetkili kamu kurumları ve özel kişiler ile paylaşılabilecektir.\",\n      \"aciklama\": \"Verileriniz iş ortakları ve hatta 'özel kişiler' gibi belirsiz üçüncü taraflarla paylaşılabilir. Paylaşım kapsamı çok geniştir.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M65\",\n      \"kategori\": \"veri_paylasimi_ve_aktarim\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Yemek.com ayrıca kişisel verilerinizi bağlı bulunduğumuz Mediazone Grubunun katılımını gerektiren ticari ve operasyonel faaliyetlerin yürütülmesinin sağlanması amacıyla Mediazone Grubu ile ... aktarabilecektir.\",\n      \"aciklama\": \"Verileriniz şirketin ait olduğu grup yapısı (Mediazone) içindeki diğer şirketlere de aktarılabilir. Bu, veri akışını kontrol etmeyi zorlaştırır.\",\n      \"guven\": 0.9\n    },\n    {\n      \"madde_id\": \"M66\",\n      \"kategori\": \"veri_paylasimi_ve_aktarim\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Veri Sahibi olarak, yukarıda belirtilen amaçlarla sınırlı olmak kaydı ile bahsi geçen üçüncü tarafların kişisel verilerinizi dünyanın her yerindeki sunucularında saklayabileceğini, bu hususa peşinen muvafakat ettiğinizi kabul edersiniz.\",\n      \"aciklama\": \"Verileriniz güvencesiz olabilecek ülkelerdeki sunucularda saklanabilir ve bunu önceden kabul etmiş sayılırsınız. KVKK'nın yurt dışı aktarım kısıtlamalarını zedeler.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M84\",\n      \"kategori\": \"uyusmazlik_ve_delil\",\n      \"ciddiyet\": \"dusuk\",\n      \"alinti\": \"Bununla birlikte taleplerinizin yerine getirilmesi nedeniyle ek bir maliyet doğması hâlinde Kişisel Verileri Koruma Kurulunca belirlenen tarifedeki ücretin talep edilebileceğini hatırlatmak isteriz.\",\n      \"aciklama\": \"Veri silme veya düzeltme talebinizde, Kurul'un belirlediği bir ücret ödemeyi kabul etmiş olabilirsiniz. Bu, hakkınızı kullanmayı maliyetli hale getirebilir.\",\n      \"guven\": 0.85\n    },\n    {\n      \"madde_id\": \"M85\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Yemek.com’un işbu Politika, iş gereksinimleri, kanuni gereksinimler doğması halinde tek taraflı olarak güncelleme hakkı saklıdır.\",\n      \"aciklama\": \"Şirket gizlilik politikasını tek taraflı değiştirebilir. Sizin onayınız alınmaz, sadece yeni halini ziyaret etmeniz önerilir.\",\n      \"guven\": 0.95\n    }\n  ],\n  \"enjeksiyon_suphesi\": [],\n  \"sayfa_turu\": \"gizlilik\",\n  \"genel_not\": \"Metin standart bir gizlilik politikasıdır ancak veri paylaşımı, yurt dışı aktarım ve tek taraflı değişiklik maddeleri tüketici aleyhine geniş yorum alanı bırakmaktadır.\"\n}"
+}

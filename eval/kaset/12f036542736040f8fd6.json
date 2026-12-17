@@ -1,0 +1,27 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "kullanim": {
+  "prompt_tokens": 4863,
+  "completion_tokens": 1238,
+  "total_tokens": 6101,
+  "cost": 0.00030683,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00030683,
+   "upstream_inference_prompt_cost": 0.00014589,
+   "upstream_inference_completions_cost": 0.00016094
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "icerik": "{\n  \"maddeler\": [\n    {\n      \"madde_id\": \"M104\",\n      \"kategori\": \"sorumluluk_sinirlama\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Spotify'ın maruz kaldığı, aşağıdakilerden kaynaklanan veya bunlarla bağlantılı olan ve makul olarak öngörülebilir her türlü zarar, kayıp ve makul masraf (makul avukatlık ücretleri ve masrafları da dahil) karşısında Spotify'ı tazmin etmeyi ve beri kılmayı kabul edersiniz\",\n      \"aciklama\": \"Hizmeti kullanırken yaptığınız herhangi bir eylemden doğan tüm zararlara karşı şirketi tazminatla yükümlü kılarsınız. Bu madde, şirketin kendi hatalarından kaynaklanabilecek mali riskleri tamamen size aktarır.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M120\",\n      \"kategori\": \"uyusmazlik_ve_delil\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"SİZ VE SPOTIFY, BİRBİRİNİZE KARŞI HERHANGİ BİR TOPLU YA DA TEMSİLİ GİBİ GÖRÜNEN DAVADA BİR DAVACI YA DA TOPLU DAVA TARAFI OLARAK DEĞİL, YALNIZCA KENDİ SIFATINIZLA İDDİADA BULUNABİLECEĞİNİZİ KABUL EDERSİNİZ.\",\n      \"aciklama\": \"Başka kullanıcılarla birlikte toplu dava açma hakkınızı kaybedersiniz. Tek başınıza dava açmanız gerektiği için küçük hak kaybını telafi etmek ekonomik olarak imkansız hale gelebilir.\",\n      \"guven\": 0.98\n    },\n    {\n      \"madde_id\": \"M123\",\n      \"kategori\": \"uyusmazlik_ve_delil\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Siz ve Spotify... zorunlu bağlayıcı bireysel tahkim ile çözümleneceğini kabul edesiniz. Tahkim, mahkemede görülen bir davaya göre daha gayriresmidir. TAHKİMDE HAKİM YA DA JÜRİ BULUNMAZ VE TAHKİM KARARININ MAHKEMECE İNCELENMESİ SINIRLIDIR.\",\n      \"aciklama\": \"Tüm uyuşmazlıklar mahkeme yerine gizli tahkimle çözülür. Hakiminize itiraz edemezsiniz ve kararlar mahkemeler tarafından kolayca denetlenemez, bu da haksız kararlara karşı güvencenizi zayıflatır.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M128\",\n      \"kategori\": \"uyusmazlik_ve_delil\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Tüm tahkimler, iddiada bulunan tarafın iddiaya yol açan eylemi, ihmali ya da kusuru ilk öğrendiği ya da makul olarak öğrenmiş olması gereken tarihten itibaren BİR (1) YIL içinde bir talep gönderilerek başlatılmalıdır\",\n      \"aciklama\": \"Hakkınızda bir ihlal olduğunu öğrendikten sonra sadece 1 yılınız vardır. Bu süre dolduğunda artık hiçbir hukuki çözüm yolu bulunamaz ve hakkınızı kaybedersiniz.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M135\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Bu Şartlar'da yapılacak herhangi bir değişiklik sonrasında Spotify Hizmeti'ni kullanmanız, bu değişiklikleri kabul ettiğiniz anlamına gelir.\",\n      \"aciklama\": \"Şirket kuralları tek taraflı olarak değişebilir. Değişikliklere itiraz etmeseniz bile hizmeti kullanmaya devam etmeniz, yeni kuralları kabul ettiğiniz sayılır.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M141\",\n      \"kategori\": \"sorumluluk_sinirlama\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Spotify, Şartlar'ı ve Şartlar'daki haklarından herhangi birini tamamen ya da kısmen devir ve temlik edebilir ve Spotify, Şartlar kapsamındaki yükümlülüklerinden herhangi birini devredebilir.\",\n      \"aciklama\": \"Şirket sözleşmedeki tüm hak ve yükümlülüklerini üçüncü kişilere satabilir veya devredabilir. Bu durumda hizmet veren veya sorumlusu değişebilir, ancak sizin onayınız alınmaz.\",\n      \"guven\": 0.90\n    }\n  ],\n  \"enjeksiyon_suphesi\": [],\n  \"sayfa_turu\": \"kullanim_kosullari\",\n  \"genel_not\": \"Metin, tüketiciyi ağır tazminat yükümlülüklerine bağlayan, toplu dava hakkını elinden alan ve zorunlu tahkimle yargı yolunu kısıtlayan oldukça aleyhane hükümler içermektedir.\"\n}"
+}

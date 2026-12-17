@@ -1,0 +1,15 @@
+{
+  "belge": "yemekcomgizlilik",
+  "ad": "Yemek.com Gizlilik Politikası",
+  "url": "https://yemek.com/gizlilik-politikasi/",
+  "tur": "gizlilik",
+  "alinmaTarihi": "2026-12-17",
+  "maddeler": [
+    { "id": "yg-01", "kategori": "veri_paylasimi_ve_aktarim", "alintilar": ["hedefleme, profilleme ve analizlerin yapılması"], "not": "Kullanım alışkanlıklarından profilleme ve yeniden pazarlama." },
+    { "id": "yg-02", "kategori": "veri_paylasimi_ve_aktarim", "alintilar": ["kanunen yetkili kamu kurumları ve özel kişiler ile paylaşılabilecektir", "yurtdışındaki iştiraklerimiz, hissedarlarımız ve iş ortaklarıyla paylaşılabilecektir"], "not": "Geniş alıcı grubu ve yurt dışına aktarım." },
+    { "id": "yg-03", "kategori": "veri_paylasimi_ve_aktarim", "alintilar": ["kişisel verileriniz kullanılarak elde edilen yeni verileri"], "not": "Türetilmiş verilerin iş ortaklarına ve grup şirketlerine aktarımı." },
+    { "id": "yg-04", "kategori": "veri_paylasimi_ve_aktarim", "alintilar": ["dünyanın her yerindeki sunucularında saklayabileceğini, bu hususa peşinen muvafakat ettiğinizi kabul edersiniz"], "not": "Dünyanın her yerinde saklamaya peşin rıza." },
+    { "id": "yg-05", "kategori": "sorumluluk_sinirlama", "alintilar": ["bu kapsamda doğacak her türlü sorumluluğun size ait olacağını beyan edersiniz"], "not": "Veri işlemeye itiraz edenin sorumluluğu üstlenmesi.", "hafif": true },
+    { "id": "yg-06", "kategori": "tek_tarafli_degisiklik", "alintilar": ["tek taraflı olarak güncelleme hakkı saklıdır"], "not": "Politikayı tek taraflı güncelleme, takip yükü kullanıcıda." }
+  ]
+}

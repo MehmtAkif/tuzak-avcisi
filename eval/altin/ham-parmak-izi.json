@@ -1,0 +1,29 @@
+{
+ "aciklama": "eval/ham/*.txt dosyaları telif nedeniyle repoda yok. Metinleri altın dosyalardaki url'lerden alınma tarihindeki haliyle edinen biri, bu parmak izleriyle birebir aynı metni kullandığını doğrulayabilir; kasetler (eval/kaset) yalnızca birebir aynı metinle eşleşir.",
+ "dosyalar": {
+  "arabam.txt": {
+   "sha256": "a6465879618d0789226361c14eaf1db24fdf8aa0f88d801843916d845aacc0f3",
+   "bayt": 45528
+  },
+  "dr.txt": {
+   "sha256": "5cd64bcf54997af7db7a3dba632560775b650ac94941dc5a71181f46e4d116fb",
+   "bayt": 22055
+  },
+  "netflix.txt": {
+   "sha256": "c255f368fa847e5370c70ac3d2907f7c9fe2d1856a986e86f4d4f08320b6ef1e",
+   "bayt": 26748
+  },
+  "spotify.txt": {
+   "sha256": "29e14d74047880cd906418ef0f20c6f2f0b30ec7cf65785151968ae399d5475c",
+   "bayt": 50243
+  },
+  "yemekcom.txt": {
+   "sha256": "3d0026212bd44124919b48879e0b9b8bafd328158b4df8bebb11d4dbb5bf8f73",
+   "bayt": 15592
+  },
+  "yemekcomgizlilik.txt": {
+   "sha256": "6ee1a15d37fa0da97731423eba108125672cdf413b7c56799330dc3a895f4520",
+   "bayt": 14346
+  }
+ }
+}

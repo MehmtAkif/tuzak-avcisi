@@ -1,0 +1,27 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "kullanim": {
+  "prompt_tokens": 1231,
+  "completion_tokens": 68,
+  "total_tokens": 1299,
+  "cost": 0.00004577,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00004577,
+   "upstream_inference_prompt_cost": 0.00003693,
+   "upstream_inference_completions_cost": 0.00000884
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "icerik": "{\n  \"maddeler\": [],\n  \"enjeksiyon_suphesi\": [],\n  \"sayfa_turu\": \"sozlesme_degil\",\n  \"genel_not\": \"Metin hukuki bir sözleşme veya kullanım koşulu değil, kurgusal bir haber metnidir.\"\n}"
+}

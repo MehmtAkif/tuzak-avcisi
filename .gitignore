@@ -1,0 +1,8 @@
+.env
+node_modules/
+dist/
+cypress/videos/
+cypress/screenshots/
+deneme/
+# telifli ham sözleşme metinleri (bkz. eval/altin/ham-parmak-izi.json)
+eval/ham/

@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Tuzak Avcısı",
+  "version": "0.1.0",
+  "description": "Kullanım koşulları, gizlilik ve abonelik metinlerindeki riskli maddeleri alıntısıyla gösterir. Hukuki tavsiye değildir.",
+  "minimum_chrome_version": "116",
+  "icons": { "16": "ikon/16.png", "32": "ikon/32.png", "48": "ikon/48.png", "128": "ikon/128.png" },
+  "action": { "default_title": "Tuzak Avcısı", "default_icon": { "16": "ikon/16.png", "32": "ikon/32.png" } },
+  "side_panel": { "default_path": "panel.html" },
+  "options_page": "ayarlar.html",
+  "background": { "service_worker": "arkaplan.js", "type": "module" },
+  "permissions": ["storage", "sidePanel", "activeTab", "scripting", "tabs"],
+  "host_permissions": ["https://openrouter.ai/*"],
+  "content_scripts": [
+    { "matches": ["http://*/*", "https://*/*"], "js": ["icerik.js"], "run_at": "document_idle" }
+  ],
+  "content_security_policy": { "extension_pages": "script-src 'self'; object-src 'self'; connect-src https://openrouter.ai http://localhost:* http://127.0.0.1:*" }
+}

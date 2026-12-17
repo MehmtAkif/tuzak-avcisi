@@ -1,0 +1,81 @@
+:root {
+  --zemin: #f7f6f3;
+  --kart: #ffffff;
+  --yazi: #1d1d1f;
+  --soluk: #5d5d63;
+  --cizgi: #e3e1dc;
+  --vurgu: #1f4e9c;
+  --yuksek: #b42318;
+  --yuksek-z: #fdecea;
+  --orta: #b54708;
+  --orta-z: #fef3e6;
+  --dusuk: #2e6b3a;
+  --dusuk-z: #ecf6ee;
+  --amber-z: #fff8e1;
+  --amber-c: #e0b545;
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--yazi);
+  background: var(--zemin);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+button {
+  font: inherit; cursor: pointer; border: 0; border-radius: 8px; padding: 8px 14px;
+  background: var(--vurgu); color: #fff; font-weight: 600;
+}
+button.ikincil { background: transparent; color: var(--vurgu); border: 1px solid var(--vurgu); margin-top: 12px; }
+button.baglanti { background: none; color: var(--vurgu); padding: 2px 4px; font-weight: 600; text-decoration: underline; }
+button:focus-visible { outline: 3px solid #9bb8ea; outline-offset: 2px; }
+.kucuk { font-size: 12px; color: var(--soluk); }
+
+.uyari-bandi {
+  position: sticky; top: 0; z-index: 2;
+  background: #1d1d1f; color: #f5f5f5; padding: 10px 14px; font-size: 12.5px;
+}
+.uyari-bandi strong { color: #ffd54a; }
+
+.durum { padding: 28px 18px; text-align: center; }
+.durum h2 { font-size: 17px; margin: 0 0 6px; }
+.durum.hata h2 { color: var(--yuksek); }
+.donen { width: 28px; height: 28px; margin: 0 auto 10px; border: 3px solid var(--cizgi); border-top-color: var(--vurgu); border-radius: 50%; animation: don 0.9s linear infinite; }
+@keyframes don { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .donen { animation: none; } }
+
+.rapor { padding: 14px; }
+.skor { display: flex; gap: 14px; align-items: center; background: var(--kart); border: 1px solid var(--cizgi); border-radius: 12px; padding: 14px; flex-wrap: wrap; }
+.skor-sayi { font-size: 40px; font-weight: 800; line-height: 1; min-width: 64px; text-align: center; font-variant-numeric: tabular-nums; }
+.skor-etiket { font-weight: 700; font-size: 16px; }
+.bant-yuksek .skor-sayi, .bant-yuksek .skor-etiket { color: var(--yuksek); }
+.bant-orta .skor-sayi, .bant-orta .skor-etiket { color: var(--orta); }
+.bant-dusuk .skor-sayi, .bant-dusuk .skor-etiket { color: var(--dusuk); }
+.skor.belirsiz .skor-sayi { color: var(--soluk); }
+.skor-nasil { flex-basis: 100%; }
+.skor-nasil summary { font-size: 12px; color: var(--vurgu); cursor: pointer; }
+
+.kutu { border-radius: 10px; padding: 10px 14px; margin-top: 12px; }
+.kutu h3 { margin: 0 0 6px; font-size: 14px; }
+.kutu ul { margin: 0; padding-left: 18px; }
+.kutu li { margin: 3px 0; }
+.belirsizlik { background: var(--amber-z); border: 1px solid var(--amber-c); }
+.enjeksiyon { background: var(--yuksek-z); border: 1px solid #f1a9a0; }
+.enjeksiyon q { font-style: italic; }
+.hata-metni { color: var(--yuksek); }
+
+.baslik { font-size: 15px; margin: 18px 0 8px; }
+.maddeler { display: grid; gap: 10px; }
+.madde { background: var(--kart); border: 1px solid var(--cizgi); border-left: 4px solid var(--cizgi); border-radius: 10px; padding: 10px 12px; }
+.madde.ciddiyet-yuksek { border-left-color: var(--yuksek); }
+.madde.ciddiyet-orta { border-left-color: var(--orta); }
+.madde.ciddiyet-dusuk { border-left-color: var(--dusuk); }
+.madde header { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.kategori { font-weight: 700; }
+.etiket { font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 99px; }
+.c-yuksek { background: var(--yuksek-z); color: var(--yuksek); }
+.c-orta { background: var(--orta-z); color: var(--orta); }
+.c-dusuk { background: var(--dusuk-z); color: var(--dusuk); }
+.emin-degil { background: var(--amber-z); color: #7a5a00; border: 1px dashed var(--amber-c); }
+.aciklama { margin: 6px 0; }
+.alinti { margin: 6px 0; padding: 6px 10px; border-left: 3px solid var(--cizgi); background: #faf9f7; color: #3a3a3e; font-family: Georgia, "Times New Roman", serif; font-size: 13px; }
+.madde footer { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.kapsam { margin-top: 16px; border-top: 1px solid var(--cizgi); padding-top: 8px; }
+.kapsam details summary { cursor: pointer; }

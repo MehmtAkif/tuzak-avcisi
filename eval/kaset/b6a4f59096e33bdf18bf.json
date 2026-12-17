@@ -1,0 +1,27 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "kullanim": {
+  "prompt_tokens": 5882,
+  "completion_tokens": 1154,
+  "total_tokens": 7036,
+  "cost": 0.00032648,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00032648,
+   "upstream_inference_prompt_cost": 0.00017646,
+   "upstream_inference_completions_cost": 0.00015002
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "icerik": "{\n  \"maddeler\": [\n    {\n      \"madde_id\": \"M24\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Hizmetler'i sürekli geliştirmeyi ve iyileştirmeyi amaçlıyoruz ve Spotify Hizmeti'nin tamamını veya bir kısmını değiştirebilir, askıya alabilir ya da (belirli işlevler, özellikler, abonelik planları ve promosyon teklifleri dahil) sağlamayı durdurabiliriz (geçici veya kalıcı olarak).\",\n      \"aciklama\": \"Şirket, hizmeti tamamen veya kısmen tek taraflı olarak sonlandırabilir veya askıya alabilir. Bu durum, ödediğiniz ücret karşılığında aldığınız hizmetin aniden kesilebileceği anlamına gelir.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M25\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Spotify, Spotify Hizmeti ile herhangi bir belirli içeriği sunmakla yükümlü değildir ve Spotify ya da ilgili sahipler belirli şarkılara, videolara, podcast'lere, sesli kitaplara ve diğer İçerikler'e erişimi önceden bildirimde bulunmaksızın kaldırabilir.\",\n      \"aciklama\": \"Beğendiğiniz müzik veya podcast'ler şirketin veya telif hakkı sahiplerinin isteğiyle, size haber vermeden anlık olarak kaldırılabilir.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M31\",\n      \"kategori\": \"hesap_kapatma_fesih\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Spotify herhangi bir gerekçeyle kullanıcı adınızı geri alabilir veya değiştirmenizi gerekli kılabilir.\",\n      \"aciklama\": \"Şirket, hiçbir açıklama yapmadan hesabınızın kimliğini (kullanıcı adını) zorla değiştirebilir veya elinden alabilir. Bu, hesap bütünlüğünüzü bozar.\",\n      \"guven\": 0.90\n    },\n    {\n      \"madde_id\": \"M48\",\n      \"kategori\": \"otomatik_yenileme_ve_ucret\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Aksi belirtilmedikçe (örneğin, Ön Ödemeli Süre için kaydolduysanız) Ücretli Abonelikler iptal edilene kadar süresiz olarak devam eder. Her faturalandırma döneminin ilk gününde tekrar faturalandırılırsınız...\",\n      \"aciklama\": \"Aboneliğiniz açıkça iptal edene kadar otomatik olarak yenilenir ve her dönem ücret tahsil edilir. Unutursanız para kaybı yaşarsınız.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M52\",\n      \"kategori\": \"otomatik_yenileme_ve_ucret\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Avantajlı Kullanım aldığınız Ücretli Abonelik için cayma hakkının Avantajlı Kullanımı başlatmanızdan on dört (14) gün sonra sona ereceğini kabul edersiniz. ... siz Ücretli Abonelik'i iptal edene kadar kararlaştırılan tutarı size her ay otomatik olarak yansıtması için Spotify'ı yetkilendirmiş olursunuz.\",\n      \"aciklama\": \"Deneme süresi bittiğinde cayma hakkı kaybolur ve ücretlendirme otomatik olarak başlar. İptal etmezseniz düzenli ödeme yapılır.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M53\",\n      \"kategori\": \"otomatik_yenileme_ve_ucret\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Satın alma işleminizin hemen sonrasında tarafınıza hizmeti sağlayacağımızı, cayma hakkınızı kaybedeceğinizi ve Spotify'a siz iptal edene kadar her ay sizden otomatik olarak ücret tahsil etme yetkisi verdiğinizi açıkça onaylarsınız.\",\n      \"aciklama\": \"Ücretli üyelik satın alındığı anda cayma hakkının sona erdiği ve otomatik ödeme talimatının verildiği kabul edilir; bu tüketiciyi bekletmeden ücret kesintisine zorlar.\",\n      \"guven\": 0.95\n    }\n  ],\n  \"enjeksiyon_suphesi\": [],\n  \"sayfa_turu\": \"kullanim_kosullari\",\n  \"genel_not\": \"Metin, özellikle deneme sürelerinin bitiminde otomatik ücretlendirmeye geçiş ve hizmetin tek taraflı sonlandırılma hakları konusunda kullanıcıyı ciddi şekilde riske atmaktadır.\"\n}"
+}

@@ -1,0 +1,21 @@
+{
+  "belge": "netflix",
+  "ad": "Netflix Kullanım Koşulları (Türkçe)",
+  "url": "https://help.netflix.com/tr/legal/termsofuse",
+  "tur": "abonelik",
+  "alinmaTarihi": "2026-12-17",
+  "maddeler": [
+    { "id": "nf-01", "kategori": "hesap_kapatma_fesih", "alintilar": ["Teklif kriterleri tamamen Netflix'in takdirine bağlı olarak belirlenir"], "not": "Teklif iptali ve hesap askıya alma tamamen şirket takdirinde." },
+    { "id": "nf-02", "kategori": "otomatik_yenileme_ve_ucret", "alintilar": ["Aboneliğinizi fatura kesim tarihinden önce iptal etmediğiniz sürece"], "not": "Otomatik yenileme ve tahsil yetkisi." },
+    { "id": "nf-03", "kategori": "otomatik_yenileme_ve_ucret", "alintilar": ["bir aya kadar olan hizmetin önceden otomatik olarak alınması"], "not": "Bir aya kadar önceden tahsil/provizyon yetkisi." },
+    { "id": "nf-04", "kategori": "otomatik_yenileme_ve_ucret", "alintilar": ["hesabınızla ilişkilendirilmiş herhangi bir Ödeme Yöntemi üzerinden ücret almamız için bize yetki vermiş sayılırsınız"], "not": "Birincil kart reddedilirse kayıtlı başka karttan çekim." },
+    { "id": "nf-05", "kategori": "otomatik_yenileme_ve_ucret", "alintilar": ["ödeme hizmeti sağlayıcıları tarafından verilen bilgileri kullanarak da güncelleyebiliriz"], "not": "Kart bilgisini bankadan alıp güncelleme ve tahsile devam.", "hafif": true },
+    { "id": "nf-06", "kategori": "otomatik_yenileme_ve_ucret", "alintilar": ["İlgili yasaların izin verdiği ölçüde ödemelerin iadesi yoktur"], "not": "Kısmi dönem için iade yok." },
+    { "id": "nf-07", "kategori": "tek_tarafli_degisiklik", "alintilar": ["hizmetimizin ücretinde zaman zaman değişiklik yapabiliriz"], "not": "Ücret değişikliği (bir ay önceden bildirimli).", "hafif": true },
+    { "id": "nf-08", "kategori": "tek_tarafli_degisiklik", "alintilar": ["herhangi bir zamanda bir başka tarafa devir veya temlik edebiliriz"], "not": "Koşulları değiştirme ve sözleşmeyi başkasına devretme." },
+    { "id": "nf-09", "kategori": "sorumluluk_sinirlama", "alintilar": ["Tarafımıza karşı tüm özel, dolaylı ya da bağlı hasarlardan feragat etmiş sayılırsınız"], "not": "\"Olduğu gibi\" hizmet ve dolaylı zarar feragati." },
+    { "id": "nf-10", "kategori": "uyusmazlik_ve_delil", "alintilar": ["HERHANGİ BİR TOPLU YA DA TEMSİLÎ DAVANIN DAVACISI"], "not": "Toplu davadan feragat." },
+    { "id": "nf-11", "kategori": "uyusmazlik_ve_delil", "alintilar": ["Bu Kullanım Koşulları, Hollanda kanunlarına tabidir"], "not": "Yabancı (Hollanda) hukuku." },
+    { "id": "nf-12", "kategori": "icerik_ve_lisans", "alintilar": ["dünya çapında ve süresiz olarak kullanmakta serbesttir"], "not": "Geri bildirimin karşılıksız, süresiz kullanımı ve manevi haktan feragat." }
+  ]
+}

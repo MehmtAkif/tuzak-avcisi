@@ -1,0 +1,28 @@
+{
+  "name": "tuzak-avcisi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@page-agent/page-controller": "^1.12.4",
+    "cypress": "^16.2.1",
+    "esbuild": "^0.28.2",
+    "start-server-and-test": "^3.0.13",
+    "zod": "^4.6.7"
+  },
+  "description": "Tuzak Avcısı: ToS / sözleşme tuzağı yakalayan Chrome eklentisi (YZM301 Ödev 4)",
+  "scripts": {
+    "derle": "node araclar/derle.mjs",
+    "test": "npm run test:birim && npm run test:e2e",
+    "test:birim": "node --test tests/*.test.js",
+    "eval": "node eval/enjeksiyon.mjs && node eval/calistir.mjs",
+    "eval:canli": "node eval/enjeksiyon.mjs --canli && node eval/calistir.mjs --canli",
+    "sunucu": "node araclar/sunucu.mjs --port=8094",
+    "sunucu:kaydet": "node araclar/sunucu.mjs --port=8093 --kaydet",
+    "cy:run": "cypress run",
+    "cy:demo": "cypress run --config-file cypress.demo.config.js",
+    "test:e2e": "npm run derle && start-server-and-test sunucu http://localhost:8094/demo/ cy:run",
+    "demo:video": "npm run derle && start-server-and-test sunucu:video http://localhost:8095/demo/ cy:demo",
+    "sunucu:video": "node araclar/sunucu.mjs --port=8095 --gecikme=1500"
+  }
+}

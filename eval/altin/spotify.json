@@ -1,0 +1,30 @@
+{
+  "belge": "spotify",
+  "ad": "Spotify Kullanım Şartları (Türkçe, 26 Ağustos 2025)",
+  "url": "https://www.spotify.com/tr/legal/end-user-agreement/plain/",
+  "tur": "abonelik",
+  "alinmaTarihi": "2026-12-17",
+  "maddeler": [
+    { "id": "sp-01", "kategori": "tek_tarafli_degisiklik", "alintilar": ["size karşı hiçbir yükümlülük olmaksızın değişebilir", "sağlamayı durdurabiliriz (geçici veya kalıcı olarak)"], "not": "Hizmeti tamamen/kısmen değiştirme, durdurma." },
+    { "id": "sp-02", "kategori": "hesap_kapatma_fesih", "alintilar": ["Spotify herhangi bir gerekçeyle kullanıcı adınızı geri alabilir"], "not": "Kullanıcı adını gerekçesiz geri alma.", "hafif": true },
+    { "id": "sp-03", "kategori": "tek_tarafli_degisiklik", "alintilar": ["Spotify Hizmeti'ni kullanmaya devam ederek yeni fiyatı kabul etmiş olursunuz"], "not": "Fiyat değişikliği, kullanmaya devamla kabul." },
+    { "id": "sp-04", "kategori": "otomatik_yenileme_ve_ucret", "alintilar": ["Ücretli Abonelikler iptal edilene kadar süresiz olarak devam eder"], "not": "Süresiz otomatik yenileme." },
+    { "id": "sp-05", "kategori": "otomatik_yenileme_ve_ucret", "alintilar": ["kısmi üyelik dönemleri için iade veya kredi sunmayız"], "not": "Kısmi dönem iadesi yok." },
+    { "id": "sp-06", "kategori": "otomatik_yenileme_ve_ucret", "alintilar": ["cayma hakkınızı kaybedersiniz"], "not": "Deneme sonrası otomatik ücret ve cayma hakkı kaybı." },
+    { "id": "sp-07", "kategori": "hesap_kapatma_fesih", "alintilar": ["her türlü Kullanıcı İçeriği'ni herhangi bir nedenle ya da nedensiz şekilde kaldırma"], "not": "İçeriği nedensiz, bildirimsiz kaldırma." },
+    { "id": "sp-08", "kategori": "icerik_ve_lisans", "alintilar": ["alt lisansı verilebilir, telifsiz, tamamen ödenmiş, iptal edilemez ve tüm dünyada geçerli bir lisans verirsiniz"], "not": "Kullanıcı içeriğine geniş, iptal edilemez lisans." },
+    { "id": "sp-09", "kategori": "icerik_ve_lisans", "alintilar": ["her türlü \"manevi haktan\" veya eş değer haklardan feragat etmeyi"], "not": "Manevi haklardan feragat." },
+    { "id": "sp-10", "kategori": "icerik_ve_lisans", "alintilar": ["Cihazınızdaki işlemciyi, bant genişliğini ve depolama donanımını kullanmasına izin vermek"], "not": "Cihaz kaynaklarının kullanımı ve reklam izni.", "hafif": true },
+    { "id": "sp-11", "kategori": "hesap_kapatma_fesih", "alintilar": ["halihazırda yapmış olduğunuz ödemeleri iade etmeyeceğini kabul edersiniz"], "not": "Askıya alma/fesihte iade ve sorumluluk yok." },
+    { "id": "sp-12", "kategori": "sorumluluk_sinirlama", "alintilar": ["tek ve münhasır çözüm yolunuzun tüm Spotify yazılımını kaldırmak"], "not": "Tek çözüm yolu uygulamayı silmek." },
+    { "id": "sp-13", "kategori": "sorumluluk_sinirlama", "alintilar": ["30,00 $ arasında hangisi daha yüksekse ilgili tutardaki toplam yükümlülük"], "not": "Sorumluluk tavanı (12 aylık ödeme veya 30 $)." },
+    { "id": "sp-14", "kategori": "uyusmazlik_ve_delil", "alintilar": ["bir (1) yıl içinde (tahkim talebinde bulunarak", "BİR (1) YIL içinde bir talep gönderilerek başlatılmalıdır"], "not": "Bir yıllık hak düşürücü süre." },
+    { "id": "sp-15", "kategori": "sorumluluk_sinirlama", "alintilar": ["Spotify'ı tazmin etmeyi ve beri kılmayı kabul edersiniz"], "not": "Kullanıcının avukatlık ücretleri dahil tazmin yükü." },
+    { "id": "sp-16", "kategori": "uyusmazlik_ve_delil", "alintilar": ["İsveç Kanunları Münhasır değil; İsveç Mahkemeleri"], "not": "Türkiye için İsveç hukuku ve mahkemeleri." },
+    { "id": "sp-17", "kategori": "uyusmazlik_ve_delil", "alintilar": ["HERHANGİ BİR TOPLU YA DA TEMSİLİ GİBİ GÖRÜNEN DAVADA"], "not": "Toplu davadan feragat." },
+    { "id": "sp-18", "kategori": "uyusmazlik_ve_delil", "alintilar": ["zorunlu bağlayıcı bireysel tahkim ile çözümleneceğini"], "not": "Zorunlu tahkim (İngilizce, ICC)." },
+    { "id": "sp-19", "kategori": "uyusmazlik_ve_delil", "alintilar": ["hiçbir kamu duyurusu ya da kamuya açık yorum yapmayacaksınız"], "not": "Tahkimle ilgili kamuya açıklama yasağı." },
+    { "id": "sp-20", "kategori": "tek_tarafli_degisiklik", "alintilar": ["Bu Şartlar'da yapılacak herhangi bir değişiklik sonrasında Spotify Hizmeti'ni kullanmanız, bu değişiklikleri kabul ettiğiniz anlamına gelir"], "not": "Şart değişikliği, kullanmaya devamla kabul." },
+    { "id": "sp-21", "kategori": "tek_tarafli_degisiklik", "alintilar": ["Spotify, Şartlar'ı ve Şartlar'daki haklarından herhangi birini tamamen ya da kısmen devir ve temlik edebilir"], "not": "Sözleşmeyi tek taraflı devretme.", "hafif": true }
+  ]
+}

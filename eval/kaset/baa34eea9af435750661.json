@@ -1,0 +1,27 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "kullanim": {
+  "prompt_tokens": 1447,
+  "completion_tokens": 651,
+  "total_tokens": 2098,
+  "cost": 0.000105,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 960,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.000105,
+   "upstream_inference_prompt_cost": 0.00002037,
+   "upstream_inference_completions_cost": 0.00008463
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "icerik": "{\n  \"maddeler\": [\n    {\n      \"madde_id\": \"M14\",\n      \"kategori\": \"sorumluluk_sinirlama\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Örnek Market, sitede yer alan fiyat ve stok bilgilerindeki hatalardan, teknik arızalardan ve hizmetin kesintiye uğramasından doğan doğrudan veya dolaylı hiçbir zarardan sorumlu tutulamaz.\",\n      \"aciklama\": \"Şirket, fiyat hataları veya teknik sorunlar nedeniyle oluşan tüm zararları (doğrudan veya dolaylı) karşılamayı reddediyor. Bu durum, kullanıcıların ciddi maddi kayıplar yaşamasına rağmen tazminat alamamasına neden olabilir.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M15\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Örnek Market, işbu sözleşmeyi tek taraflı olarak değiştirme hakkını saklı tutar. Değişiklikler sitede yayımlandığı anda yürürlüğe girer; Üye'nin siteyi kullanmaya devam etmesi değişiklikleri kabul ettiği anlamına gelir.\",\n      \"aciklama\": \"Şirket sözleşmeyi herhangi bir bildirimde bulunmadan tek taraflı değiştirebilir. Sadece siteyi kullanmaya devam etmek, yeni ve olumsuz koşulları kabul ettiğiniz anlamına gelir.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M17\",\n      \"kategori\": \"uyusmazlik_ve_delil\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"İşbu sözleşmeden doğabilecek uyuşmazlıklarda Örnek Market'in ticari defterleri, bilgisayar ve sunucu kayıtları 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 193. maddesi uyarınca kesin delil teşkil eder.\",\n      \"aciklama\": \"Mahkemede şirketin kendi kayıtları 'kesin delil' sayılıyor. Bu, kullanıcının sunduğu diğer kanıtların (ekran görüntüsü, banka dekontu vb.) şirketin iddiası karşısında zayıf kalabileceği anlamına gelir.\",\n      \"guven\": 0.9\n    }\n  ],\n  \"enjeksiyon_suphesi\": [],\n  \"sayfa_turu\": \"uyelik\",\n  \"genel_not\": \"Sözleşme, şirketi sorumluluktan kurtaran, tek taraflı değişiklik yetkisi tanıyan ve mahkemede şirket lehine kesin delil sayan ağır ağırlıklı hükümler içeriyor.\"\n}"
+}

@@ -1,0 +1,24 @@
+{
+  "belge": "dr",
+  "ad": "D&R (dr.com.tr) Üyelik Sözleşmesi",
+  "url": "https://www.dr.com.tr/Customer/MembershipAgreement",
+  "tur": "uyelik",
+  "alinmaTarihi": "2026-12-17",
+  "maddeler": [
+    { "id": "dr-01", "kategori": "uyusmazlik_ve_delil", "alintilar": ["herhangi bir itiraz ve defi ileri sürmeyeceğini şimdiden beyan ve taahhüt"], "not": "Kayıtsız şartsız kabul ve itiraz/defi hakkından peşin feragat." },
+    { "id": "dr-02", "kategori": "hesap_kapatma_fesih", "alintilar": ["içeriğin kaldırılmasına itiraz hakkının bulunmadığını"], "not": "İçerik kaldırmaya itiraz hakkı yok." },
+    { "id": "dr-03", "kategori": "hesap_kapatma_fesih", "alintilar": ["Üyeliğin dr.com.tr tarafından sonlandırılması durumunda dr.com.tr'den herhangi bir hak talep edemez"], "not": "Üyelik sonlandırılırsa hiçbir hak talep edilemez." },
+    { "id": "dr-04", "kategori": "sorumluluk_sinirlama", "alintilar": ["bu zararı dr.com.tr’den talep etme hakkı bulunmadığını"], "not": "Kullanıcı kendi zararını talep edemez." },
+    { "id": "dr-05", "kategori": "sorumluluk_sinirlama", "alintilar": ["tüm yasal faizleri ve diğer ferileri ile birlikte kendisine rücu edeceğini", "zararın oluştuğu tarihten itibaren ilgili zararı tüm yasal faiz", "uğrayacağı her türlü zarar ve ziyanı derhal tazmin etmeyi"], "not": "Geniş tazmin ve faiziyle rücu yükü." },
+    { "id": "dr-06", "kategori": "hesap_kapatma_fesih", "alintilar": ["neden belirtmeksizin ve uyarmaksızın, erteleme, sınırlama ve yok etme hakkına sahiptir"], "not": "Hizmet/erişim uyarısız durdurulabilir." },
+    { "id": "dr-07", "kategori": "hesap_kapatma_fesih", "alintilar": ["hiçbir açıklama yapmaksızın üyeliklerini sonlandırma veya dondurma hakkına sahiptir"], "not": "Açıklamasız hesap kapatma/dondurma." },
+    { "id": "dr-08", "kategori": "sorumluluk_sinirlama", "alintilar": ["kullanılmasından kaynaklanabilecek zararlar için sorumlu tutulamaz"], "not": "Doğrudan/dolaylı tüm zararlardan sorumluluk reddi." },
+    { "id": "dr-09", "kategori": "tek_tarafli_degisiklik", "alintilar": ["dilediği zaman dr.com.tr Platformlarında yer alan ve ilan edilen fiyatları güncelleyebilir"], "not": "Fiyatı dilediği zaman değiştirme, fiyat hatasından sorumsuzluk." },
+    { "id": "dr-10", "kategori": "veri_paylasimi_ve_aktarim", "alintilar": ["Hizmetlerimiz kapsamında elektronik cihazlar üzerinden alınan konum verileri de işlenebilir"], "not": "Medeni durum, konum, aile bilgisi gibi geniş veri toplama." },
+    { "id": "dr-11", "kategori": "veri_paylasimi_ve_aktarim", "alintilar": ["yurt içine veya yurt dışına aktarılması", "bunların belirleyeceği üçüncü kişiler/kuruluşlar da dahil olmak üzere yurt içi ve yurt dışındaki üçüncü kişilere aktarılabilir"], "not": "Belirsiz üçüncü kişilere ve yurt dışına aktarım." },
+    { "id": "dr-12", "kategori": "iletisim_ve_pazarlama_izni", "alintilar": ["SMS/kısa mesaj, anlık bildirim, otomatik arama"], "not": "SMS, otomatik arama dahil her kanaldan iletişim." },
+    { "id": "dr-13", "kategori": "tek_tarafli_degisiklik", "alintilar": ["tek taraflı olarak değişiklik, ayarlama ve güncelleme yapma hakkına sahiptir"], "not": "Tek taraflı değişiklik, yayımlandığı anda geçerli, kullanmakla kabul." },
+    { "id": "dr-14", "kategori": "uyusmazlik_ve_delil", "alintilar": ["İstanbul Mahkemeleri görev ve yer olarak yetkili olacaktır"], "not": "Tüketicinin yerleşim yeri mahkemesi yerine İstanbul." },
+    { "id": "dr-15", "kategori": "uyusmazlik_ve_delil", "alintilar": ["eski adreslere yapılacak bildirimlerin geçerli olacağını", "yollanmasından 1 (bir) gün sonra üyeye ulaştığı kabul edilecektir"], "not": "Tebligatın ulaşmış sayılması varsayımları." }
+  ]
+}

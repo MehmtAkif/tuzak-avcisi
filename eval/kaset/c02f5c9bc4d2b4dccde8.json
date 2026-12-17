@@ -1,0 +1,27 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "kullanim": {
+  "prompt_tokens": 2282,
+  "completion_tokens": 811,
+  "total_tokens": 3093,
+  "cost": 0.00017389,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00017389,
+   "upstream_inference_prompt_cost": 0.00006846,
+   "upstream_inference_completions_cost": 0.00010543
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "icerik": "{\n  \"maddeler\": [\n    {\n      \"madde_id\": \"M44\",\n      \"kategori\": \"veri_paylasimi_ve_aktarim\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Kişisel verileriniz, Üye’liğiniz kapsamında elektronik bülten gönderilmesi, reklam ve pazarlama faaliyetleri... yurt içi ve yurt dışındaki üçüncü kişilere aktarılabilir.\",\n      \"aciklama\": \"Verileriniz sadece hizmet sunumu için değil, reklam amaçlı olarak da şirket ortakları ve yurt dışındaki üçüncü taraflarla paylaşılabilir. Bu durum gizlilik riskinizi artırır.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M49\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"dr.com.tr bu üyelik sözleşmesinin koşullarında... tek taraflı olarak değişiklik, ayarlama ve güncelleme yapma hakkına sahiptir.\",\n      \"aciklama\": \"Şirket sözleşmeyi veya hizmeti bildirim yapmadan tek taraflı değiştirebilir. Sadece siteye giriş yapmak yeni kuralları kabul ettiğiniz anlamına gelir.\",\n      \"guven\": 0.98\n    },\n    {\n      \"madde_id\": \"M50\",\n      \"kategori\": \"sorumluluk_sinirlama\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"dr.com.tr'nin ve/veya üçüncü kişilerin uğrayacağı her türlü zarar ve ziyanı derhal tazmin etmeyi... kabul ve taahhüt eder.\",\n      \"aciklama\": \"Sözleşmeye uymadığınız durumlarda şirketin ve başkalarının tüm zararlarını ödemeyi kabul edersiniz. Bu madde tazminat yükünü kullanıcıya ağır şekilde yükler.\",\n      \"guven\": 0.90\n    },\n    {\n      \"madde_id\": \"M51\",\n      \"kategori\": \"uyusmazlik_ve_delil\",\n      \"ciddiyet\": \"dusuk\",\n      \"alinti\": \"İstanbul Mahkemeleri görev ve yer olarak yetkili olacaktır.\",\n      \"aciklama\": \"Dava açmak isterseniz yalnızca İstanbul mahkemelerinde yapılabilir. Bu, başka şehirdekiler için zaman ve masraf kaybına neden olabilir.\",\n      \"guven\": 0.85\n    },\n    {\n      \"madde_id\": \"M53\",\n      \"kategori\": \"iletisim_ve_pazarlama_izni\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Üye, mevcut adreslerindeki değişiklikleri yazılı olarak D&R’a 3 (üç) gün içinde bildirmedikçe, eski adreslere yapılacak bildirimlerin geçerli olacağını...\",\n      \"aciklama\": \"Adres değişikliğini bildirmezseniz, eski adrese gelen yasal bildirimler size ulaşmamış gibi sayılır. Bu, haklarınızı kaybetmenize yol açabilir.\",\n      \"guven\": 0.90\n    }\n  ],\n  \"enjeksiyon_suphesi\": [],\n  \"sayfa_turu\": \"uyelik\",\n  \"genel_not\": \"Metin, veri paylaşımını geniş tutan ve şirketin tek taraflı değişiklik hakkını sınırsız tanıyan standart ama tüketici aleyhine maddeler içeriyor.\"\n}"
+}

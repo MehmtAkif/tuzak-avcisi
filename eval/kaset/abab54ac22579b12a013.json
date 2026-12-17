@@ -1,0 +1,27 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "kullanim": {
+  "prompt_tokens": 6095,
+  "completion_tokens": 1214,
+  "total_tokens": 7309,
+  "cost": 0.00034067,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00034067,
+   "upstream_inference_prompt_cost": 0.00018285,
+   "upstream_inference_completions_cost": 0.00015782
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "icerik": "{\n  \"maddeler\": [\n    {\n      \"madde_id\": \"M8\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Teklif kriterleri tamamen Netflix'in takdirine bağlı olarak belirlenir ve kriterlere uymadığınızın saptanması hâlinde bir Teklifi iptal etme ve hesabınızı askıya alma hakkımız saklıdır.\",\n      \"aciklama\": \"Şirket, promosyon veya teklif kriterlerini kendi takdirine göre belirleyebilir ve sizi bu kriterlere uymamak gerekçesiyle tekliften çıkarıp hesabınızı askıya alabilir. Bu durum kullanıcı için beklenmedik hizmet kesintisine yol açabilir.\",\n      \"guven\": 0.9\n    },\n    {\n      \"madde_id\": \"M23\",\n      \"kategori\": \"hesap_kapatma_fesih\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Bu Kullanım Koşullarını ihlal etmeniz veya hizmeti yasadışı bir şekilde ya da dolandırıcılık amaçlı kullanmanız halinde, hizmetimizi kullanmanızı sonlandırabilir veya kısıtlayabiliriz.\",\n      \"aciklama\": \"Şirket, koşulları ihlal ettiğinizi gerekçe göstererek hesabınızı veya erişiminizi tek taraflı olarak sonlandırabilir veya kısıtlayabilir. Bu madde, şirketin denetim yetkisini geniş tutarak kullanıcıyı hak kaybına uğratabilir.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M28\",\n      \"kategori\": \"hesap_kapatma_fesih\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Bu Kullanım Koşullarını ve politikalarımızı ihlal ederseniz veya bu özellikleri kullanımınız acil bir güvenlik riski ya da yasal risk oluşturursa herhangi bir İnteraktif Özelliğe erişimi derhâl askıya alabilir veya sonlandırabiliriz.\",\n      \"aciklama\": \"İhlal veya güvenlik riski gerekçesiyle interaktif özelliklere erişiminiz anında kesilebilir. Bu, kullanıcının o anki etkileşim deneyimini ve potansiyel puanlarını/kazançlarını aniden durdurur.\",\n      \"guven\": 0.9\n    },\n    {\n      \"madde_id\": \"M29\",\n      \"kategori\": \"otomatik_yenileme_ve_ucret\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Aboneliğinizi fatura kesim tarihinden önce iptal etmediğiniz sürece, tarafımıza bir sonraki faturalama döneminin abonelik ücretini Ödeme Yöntemi üzerinden tahsil etme yetkisi vermiş olursunuz\",\n      \"aciklama\": \"Aboneliği zamanında iptal etmezseniz, şirket otomatik olarak bir sonraki dönemin ücretini kartınızdan çeker. Bu, kullanıcının unutmaları durumunda parasal kayba neden olan standart ama kritik bir otomatik yenileme maddesidir.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M31\",\n      \"kategori\": \"hesap_kapatma_fesih\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Ödeme yöntemi geçerlilik tarihinin sona ermesi, yeterli bakiye olmaması veya başka nedenlerden dolayı ödemenin başarıyla gerçekleşmemesi ve aboneliğinizi iptal etmemeniz hâlinde, abonelik ücretini geçerli bir Ödeme Yönteminden tahsil edinceye kadar hizmetimize erişiminizi askıya alabiliriz.\",\n      \"aciklama\": \"Ödeme başarısız olsa bile aboneliği iptal etmediyseniz, şirket ödeme düzelene kadar hizmeti askıya alabilir. Bu, kullanıcının pasif kalırken de borçlu sayılmasına veya hizmet kesintisine yol açar.\",\n      \"guven\": 0.9\n    },\n    {\n      \"madde_id\": \"M36\",\n      \"kategori\": \"otomatik_yenileme_ve_ucret\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"İlgili yasaların izin verdiği ölçüde ödemelerin iadesi yoktur ve tamamlanmamış abonelik dönemleri ya da kullanılmamış Netflix içerikleri için tarafımızca para iadesi ya da kredi tanımlaması yapılmamaktadır.\",\n      \"aciklama\": \"Abonelik iptal edilse bile, ödenen ücretin geri iadesi yapılmaz ve kalan süre için kredi verilmez. Kullanıcı, henüz kullanmadığı hizmetler için bile parayı kaybeder.\",\n      \"guven\": 1.0\n    }\n  ],\n  \"enjeksiyon_suphesi\": [],\n  \"sayfa_turu\": \"kullanim_kosullari\",\n  \"genel_not\": \"Sözleşme, otomatik yenileme, tek taraflı iptal hakları ve iade yapmama yükümlülüğü ile kullanıcı aleyhine güçlü ticari korumalar içermektedir.\"\n}"
+}

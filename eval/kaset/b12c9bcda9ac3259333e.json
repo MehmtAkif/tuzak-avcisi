@@ -1,0 +1,27 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "kullanim": {
+  "prompt_tokens": 6166,
+  "completion_tokens": 1353,
+  "total_tokens": 7519,
+  "cost": 0.00036087,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00036087,
+   "upstream_inference_prompt_cost": 0.00018498,
+   "upstream_inference_completions_cost": 0.00017589
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "icerik": "{\n  \"maddeler\": [\n    {\n      \"madde_id\": \"M20\",\n      \"kategori\": \"hesap_kapatma_fesih\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"arabam.com kanuni zorunluluklardan ötürü veya hiçbir gerekçe belirtmeden üyelik başvurusunu reddetme, gerekli görmesi halinde Bireysel Üye’nin hesabını kapatma, hesabı kapatılan üyenin yeni hesap açma talebini reddetme veya ek koşullar talep etme hakkını saklı tutar.\",\n      \"aciklama\": \"Şirket, herhangi bir neden göstermeden hesabınızı kapatabilir ve yeni hesap açmanıza engel olabilir. Bu durum, kullanıcı için hak kaybı ve erişim kaybı anlamına gelir.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M26\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"arabam.com, herhangi bir gerekçe belirtmeksizin Hizmetler'in kapsamında, içeriğinde veya ücretlerinde değişiklik yapma hakkını saklı tutar, bu değişiklikler Platform'da veya e-posta yoluyla bildirilir ve yayım veya bildirim tarihi itibariyle yürürlülüğe girerler.\",\n      \"aciklama\": \"Şirket hizmetleri, içeriği veya ücretleri tek taraflı olarak değiştirebilir. Bildirim yapılsa bile değişiklik hemen geçerli olur ve kullanıcı bunu kabul etmiş sayılır.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M43\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"arabam.com'un işbu sözleşmede belirlenen koşul ve şartları dilediği zaman e-posta ile bildirim yaparak veya Platformda duyuru yayınlayarak değiştirme hakkı saklıdır... Değişikliklerden sonra Platform üzerinden Hizmetlere erişim sağlanması veya Hizmetlerden faydalanılması halinde bu değişiklikler kabul edilmiş sayılır.\",\n      \"aciklama\": \"Sözleşme şartları tek taraflı değiştirilebilir. Sadece siteyi kullanmaya devam etmek, yapılan tüm değişiklikleri kabul ettiğiniz anlamına gelir.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M48\",\n      \"kategori\": \"hesap_kapatma_fesih\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Bireysel Üye bu bilgiler arasında yer alan adresinin geçerli tebligat adresi olduğunu, bu adreste meydana gelen herhangi bir değişikliği yazılı olarak arabam.com'a bildirmediği takdirde bu adrese gönderilecek tüm tebligatların geçerli olacağını kabul ve taahhüt eder.\",\n      \"aciklama\": \"Adres değişikliğinizi bildirmeseniz, şirketin o eski adrese gönderdiği yasal bildirimler size ulaşmamış gibi kabul edilir. Bu, hukuki süreçlerde aleyhinize sonuç doğurabilir.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M49\",\n      \"kategori\": \"sorumluluk_sinirlama\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Gerek hizmetin arzı ve gerekse üyelerin girdileri yönünden www.arabam.com'a hiçbir sorumluluk yüklenemez. ... arabam.com herhangi bir hukuki sorumluluk taşımaz.\",\n      \"aciklama\": \"Şirket, platformdaki ilanların doğruluğu, hizmet kalitesi veya kullanıcı etkileşimleri nedeniyle hiçbir hukuki sorumluluk kabul etmez. Zarar görürseniz tazminat talep etmeniz zordur.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M51\",\n      \"kategori\": \"sorumluluk_sinirlama\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Platform’u kullanarak yaptığı işlemlerin ve üçüncü kişilerin haklarını ihlal etmesinin hukuki tüm sorumluluğu da tek başına Bireysel Üye'ye aittir.\",\n      \"aciklama\": \"Platformda yaptığınız her türlü işlem veya başkasının hakkını ihlal eden davranışınızdan tamamen siz sorumlu tutulursunuz; şirket sorumluluğu reddeder.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M54\",\n      \"kategori\": \"sorumluluk_sinirlama\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Bireysel Üye, Motorlu Kara Taşıtlarının Ticareti Hakkında Yönetmelik kapsamında yürütmesi gereken ve ancak yetki belgesi ile yürütülebilecek faaliyetleri, Bireysel Üyelik hesabı üzerinden ... yürütmesi nedeniyle arabam.com'un uğrayacağı idari para cezası da dahil ... tüm zararları arabam.com'un ilk talebi üzerine derhal nakden ve defaten ödeyeceğini kabul, beyan ve taahhüt eder.\",\n      \"aciklama\": \"Yasal izinlerinizi (yetki belgesi) almadan ticaret yaparsanız, çıkan cezalar ve şirketin uğrayacağı tüm zararlardan siz sorumlu olup şirkete hemen ödeme yapmakla yükümlüsünüz.\",\n      \"guven\": 1.0\n    }\n  ],\n  \"enjeksiyon_suphesi\": [],\n  \"sayfa_turu\": \"uyelik\",\n  \"genel_not\": \"Sözleşme, şirketin tek taraflı değişiklik yapma, gerekçe belirtmeden hesap kapatma ve sorumlulukları tamamen reddetme konusunda geniş yetkiler tanıyan ağır hükümler içermektedir.\"\n}"
+}

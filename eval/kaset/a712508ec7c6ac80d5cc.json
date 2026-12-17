@@ -1,0 +1,27 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "kullanim": {
+  "prompt_tokens": 5869,
+  "completion_tokens": 1467,
+  "total_tokens": 7336,
+  "cost": 0.00036678,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00036678,
+   "upstream_inference_prompt_cost": 0.00017607,
+   "upstream_inference_completions_cost": 0.00019071
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "icerik": "{\n  \"maddeler\": [\n    {\n      \"madde_id\": \"M73\",\n      \"kategori\": \"icerik_ve_lisans\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Bu doğrultuda Spotify'a herhangi bir Kullanıcı İçeriğinizi ... münhasır olmayan, devredilebilir, alt lisansı verilebilir, telifsiz, tamamen ödenmiş, iptal edilemez ve tüm dünyada geçerli bir lisans verirsiniz.\",\n      \"aciklama\": \"Paylaştığınız içeriği kullanmak için şirkete süresiz, ücretsiz ve geri alınamaz geniş haklar tanımıyorsunuz. Şirket bu içeriği başkalarına devredebilir veya değiştirebilir.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M74\",\n      \"kategori\": \"icerik_ve_lisans\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Mümkün olan ve geçerli kanunlar kapsamında izin verilen ölçüde, Geri Bildirim dahil herhangi bir Kullanıcı İçeriği'nin yazarı olarak tanımlanma hakkınız ... her türlü 'manevi haktan' ... feragat etmeyi ... kabul edersiniz.\",\n      \"aciklama\": \"İçeriğinizin yazarı olarak anılma hakkınızı (manevi hak) büyük ölçüde bırakıyorsunuz; şirket içeriği sizin adınıza kullanmasa bile sorumluluk almıyor.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M75\",\n      \"kategori\": \"icerik_ve_lisans\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Spotify Hizmeti veya herhangi bir İçerik ile bağlantılı olarak geri bildirim, fikir veya öneri ('Geri Bildirim') sunmanız halinde ilgili Geri Bildirim gizli olmayacaktır ve Spotify bu Geri Bildirim'i sınırlama olmaksızın ve size ödeme yapmaksızın kullanabilir.\",\n      \"aciklama\": \"Şirkete gönderdiğiniz fikirler veya geri bildirimler şirketin mülkiyetine geçer ve size herhangi bir ücret ödemeden bunları kendi amaçları için kullanabilir.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M87\",\n      \"kategori\": \"hesap_kapatma_fesih\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Siz veya Spotify bu Şartlar'ı ihlal eder veya Spotify sizin Spotify Hizmeti'ne erişiminizi askıya alırsa Spotify'ın ... tarafınıza karşı hiçbir yükümlülüğü ve sorumluluğu olmayacağını ... halihazırda yapmış olduğunuz ödemeleri iade etmeyeceğini kabul edersiniz.\",\n      \"aciklama\": \"Hesabınız kapatıldığında veya askıya alındığında, ne kadar para ödediyseniz onu kaybedersiniz ve şirketten tazminat talep edemezsiniz.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M91\",\n      \"kategori\": \"sorumluluk_sinirlama\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Ancak bu duruma tabi olmak üzere Spotify Hizmeti 'olduğu gibi' ve 'kullanılabilir olduğu şekliyle', hiçbir türde açık, zımmi veya yasal garanti olmaksızın sunulmaktadır.\",\n      \"aciklama\": \"Hizmetin hatasız çalışacağına dair hiçbir garanti verilmiyor; hizmette sorun olsa bile şirket garantiden sorumlu tutulamıyor.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M95\",\n      \"kategori\": \"sorumluluk_sinirlama\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Spotify Hizmeti'nde yaşadığınız herhangi bir sorunda ya da memnuniyetsizlikte tek ve münhasır çözüm yolunuzun tüm Spotify yazılımını kaldırmak ve Spotify Hizmeti'ni kullanmayı durdurmak olduğunu kabul edersiniz.\",\n      \"aciklama\": \"Hizmetten memnun değilseniz veya sorun yaşarsanız başvurabileceğiniz tek çözüm hizmeti tamamen bırakmak ve silmek; başka bir düzeltme talebinde bulunamazsınız.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M96\",\n      \"kategori\": \"sorumluluk_sinirlama\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Spotify ... hiçbir durumda şunlardan sorumlu olmayacaktır: (1) her türlü dolaylı, özel, arızi, cezai, örnek niteliğindeki veya bağlı zarardan; (2) ... veri kaybı, iş veya kâr kaybından ... veya (3) ... toplam yükümlülük ... 30,00 $ arasında hangisi daha yüksekse ilgili tutardaki toplam yükümlülük.\",\n      \"aciklama\": \"Hizmet kaynaklı zararlarınız için şirket en fazla 30 dolar öder; veri kaybı veya diğer dolaylı zararlar için tazminat vermez.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M99\",\n      \"kategori\": \"uyusmazlik_ve_delil\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"bu şartlar kapsamındaki tüm iddialar, iddiada bulunan tarafın iddiaya yol açan eylemi ... ilk öğrendiği ... tarihten itibaren bir (1) yıl içinde ... başlatılmalıdır ve bu süre içerisinde belirtilmeyen hiçbir iddia için hiçbir çözüm yolu hakkı bulunmayacaktır.\",\n      \"aciklama\": \"Bir sorun yaşarsanız bunu ancak 1 yıl içinde dava edebilir veya tahkim isteyebilirsiniz; bu süre geçerse hakkınızı kaybedersiniz.\",\n      \"guven\": 1.0\n    }\n  ],\n  \"enjeksiyon_suphesi\": [],\n  \"sayfa_turu\": \"kullanim_kosullari\",\n  \"genel_not\": \"Kullanıcının içerik haklarını genişleten, hesap kapatıldığında parasını iade etmeyen ve sorumluluğunu çok düşük tutan ağır yükleyici maddeler içeriyor.\"\n}"
+}

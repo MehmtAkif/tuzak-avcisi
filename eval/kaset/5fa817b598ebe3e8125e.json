@@ -1,0 +1,27 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "kullanim": {
+  "prompt_tokens": 3291,
+  "completion_tokens": 1107,
+  "total_tokens": 4398,
+  "cost": 0.00024264,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00024264,
+   "upstream_inference_prompt_cost": 0.00009873,
+   "upstream_inference_completions_cost": 0.00014391
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "icerik": "{\n  \"maddeler\": [\n    {\n      \"madde_id\": \"M41\",\n      \"kategori\": \"sorumluluk_sinirlama\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Başkalarının hesaba erişmesine izin vererek... onların hesapta gerçekleştirdikleri tüm değişikliklerden yükümlü olduğunuzu kabul edersiniz.\",\n      \"aciklama\": \"Hesabınıza başkalarının erişmesi durumunda, o kişinin yaptığınız işlemler ve abonelik değişiklikleri için siz sorumlu tutulursunuz. Bu madde, yetkisiz erişim veya hırsızlık durumlarında dahi kullanıcının tam sorumluluğunu öngörür.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M42\",\n      \"kategori\": \"hesap_kapatma_fesih\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Sizi, Netflix'i veya ortaklarımızı kimlik hırsızlığı veya diğer hileli işlemlerden korumak için, hesabınızı sonlandırabilir veya hesabınızı askıya alabiliriz.\",\n      \"aciklama\": \"Şirket, şüpheli bir durum tespit etmesi halinde hesabınızı bildirim yapmadan veya gerekçe belirtmeden askıya alabilir veya silebilir. Bu durum kullanıcıya hizmet kullanımını aniden kesintili hale getirir.\",\n      \"guven\": 0.9\n    },\n    {\n      \"madde_id\": \"M43\",\n      \"kategori\": \"sorumluluk_sinirlama\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Tarafımıza karşı tüm özel, dolaylı ya da bağlı hasarlardan feragat etmiş sayılırsınız.\",\n      \"aciklama\": \"Netflix'in hizmet sunamadığı veya hatalı çalıştığı durumlarda, maddi veya manevi doğan dolaylı zararlar için tazminat talep hakkınızı kaybedersiniz. Bu, tüketicinin yasal tazminat haklarını kısıtlayan ağır bir hükümdür.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M44\",\n      \"kategori\": \"uyusmazlik_ve_delil\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"HERHANGİ BİR TOPLU YA DA TEMSİLÎ DAVANIN DAVACISI YA DA TOPLULUK ÜYESİ OLARAK TALEPTE BULUNAMAYACAĞINIZI KABUL ETMİŞ SAYILIRSINIZ.\",\n      \"aciklama\": \"Tüketici olarak tek başınıza dava açmak zorunda kalırsınız; benzer sorun yaşayan diğer kullanıcılarla birlikte toplu dava açmanız yasaklanır. Bu, bireysel tüketiciyi şirket karşısında hukuki savunmasız bırakır.\",\n      \"guven\": 0.95\n    },\n    {\n      \"madde_id\": \"M47\",\n      \"kategori\": \"icerik_ve_lisans\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Geri Bildirim)... size herhangi bir ek tazminat vermeksizin, sizin katkınızı belirtmeksizin veya size ödeme yapmaksızın... dünya çapında ve süresiz olarak kullanmakta serbesttir.\",\n      \"aciklama\": \"Netflix'e gönderdiğiniz fikir, yorum veya geri bildirimlerin mülkiyetini şirkete devredersiniz ve bu içerikler için hiçbir ücret veya isim hakkı talep edemezsiniz. Şirket bu fikri kendi iradesiyle sınırsız süre boyunca kullanabilir.\",\n      \"guven\": 0.9\n    },\n    {\n      \"madde_id\": \"M50\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"dusuk\",\n      \"alinti\": \"Bu Kullanım Koşullarını zaman zaman değiştirebiliriz. Somut değişiklikler olması durumunda, bu değişiklikler sizin için geçerli olmadan en az bir ay önce sizi bilgilendireceğiz.\",\n      \"aciklama\": \"Şirket sözleşme koşullarını tek taraflı olarak değiştirebilir. Ancak kullanıcıya değişiklikler yürürlüğe girmeden en az bir ay önceden haber verilmesi ve iptal hakkı tanınması kullanıcı lehinedir.\",\n      \"guven\": 0.85\n    }\n  ],\n  \"enjeksiyon_suphesi\": [],\n  \"sayfa_turu\": \"kullanim_kosullari\",\n  \"genel_not\": \"Sözleşme, özellikle toplu dava yasağı, geniş sorumluluk reddi ve hesap kapatma yetkisi açısından kullanıcı aleyhine ağır hükümler içermektedir.\"\n}"
+}

@@ -1,0 +1,27 @@
+{
+ "model": "qwen/qwen3.7-flash",
+ "kullanim": {
+  "prompt_tokens": 6195,
+  "completion_tokens": 1126,
+  "total_tokens": 7321,
+  "cost": 0.00033223,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00033223,
+   "upstream_inference_prompt_cost": 0.00018585,
+   "upstream_inference_completions_cost": 0.00014638
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "icerik": "{\n  \"maddeler\": [\n    {\n      \"madde_id\": \"M24\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Spotify Hizmeti'nin tamamını veya bir kısmını değiştirebilir, askıya alabilir ya da (belirli işlevler, özellikler, abonelik planları ve promosyon teklifleri dahil) sağlamayı durdurabiliriz (geçici veya kalıcı olarak).\",\n      \"aciklama\": \"Şirket, hizmeti tek taraflı olarak tamamen durdurabilir veya özelliklerini kaldırabilir. Bu durum kullanıcıyı bilgilendirme yükümlülüğü olmadan hizmetten mahrum bırakır.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M25\",\n      \"kategori\": \"tek_tarafli_degisiklik\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Spotify ya da ilgili sahipler belirli şarkılara, videolara, podcast'lere, sesli kitaplara ve diğer İçerikler'e erişimi önceden bildirimde bulunmaksızın kaldırabilir.\",\n      \"aciklama\": \"Satın aldığınız veya abone olduğunuz içerikler, şirketin isteğine göre ve herhangi bir uyarı verilmeden anında silinebilir. Bu, tüketicinin elde ettiği değeri riske atar.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M45\",\n      \"kategori\": \"otomatik_yenileme_ve_ucret\",\n      \"ciddiyet\": \"orta\",\n      \"alinti\": \"Geçerli kanunlara tabi olmak üzere, fiyat değişikliği geçerli olduktan sonra Spotify Hizmeti'ni kullanmaya devam ederek yeni fiyatı kabul etmiş olursunuz.\",\n      \"aciklama\": \"Fiyat artışı yapıldığında, hizmeti kullanmayı sürdürmek yeni pahalı fiyata rıza gösterdiğiniz anlamına gelir. İptal etmezseniz otomatik olarak yüksek ücret ödersiniz.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M48\",\n      \"kategori\": \"otomatik_yenileme_ve_ucret\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Aksi belirtilmedikçe ... Ücretli Abonelikler iptal edilene kadar süresiz olarak devam eder. Her faturalandırma döneminin ilk gününde tekrar faturalandırılırsınız...\",\n      \"aciklama\": \"Abonelikler açıkça iptal edilmediği sürece sonsuza kadar yenilenir ve para çekilir. Tüketici için hatırlatma yapma yükümlülüğü yoktur, sadece kendi başına iptal etmelidir.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M52\",\n      \"kategori\": \"otomatik_yenileme_ve_ucret\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Avantajlı Kullanım sona ermeden önce Ücretli Abonelik'i iptal etmezseniz cayma hakkınızı kaybedersiniz ve siz Ücretli Abonelik'i iptal edene kadar kararlaştırılan tutarı size her ay otomatik olarak yansıtması için Spotify'ı yetkilendirmiş olursunuz.\",\n      \"aciklama\": \"Deneme süresi bittiğinde aboneliği kapatmazsanız, cayma hakkınızı kaybedersiniz ve şirket sizi otomatik olarak ücretli üyeliğe geçirir. Bu, tüketicinin haberi olmadan borçlanmasına neden olur.\",\n      \"guven\": 1.0\n    },\n    {\n      \"madde_id\": \"M53\",\n      \"kategori\": \"otomatik_yenileme_ve_ucret\",\n      \"ciddiyet\": \"yuksek\",\n      \"alinti\": \"Satın alma işleminizin hemen sonrasında tarafınıza hizmeti sağlayacağımızı, cayma hakkınızı kaybedeceğinizi ve Spotify'a siz iptal edene kadar her ay sizden otomatik olarak ücret tahsil etme yetkisi verdiğinizi açıkça onaylarsınız.\",\n      \"aciklama\": \"Hizim hemen başladığı için 14 günlük cayma hakkının çok erken kaybedildiği kabul ettiriliyor. Ayrıca sürekli otomatik ödeme yetkisi veriliyor.\",\n      \"guven\": 1.0\n    }\n  ],\n  \"enjeksiyon_suphesi\": [],\n  \"sayfa_turu\": \"kullanim_kosullari\",\n  \"genel_not\": \"Sözleşme, özellikle deneme sürelerinin bitiminde otomatik ücretlendirme ve içeriklerin tek taraflı kaldırılması konularında kullanıcı aleyhine ağır hükümler içermektedir.\"\n}"
+}
