@@ -23,6 +23,8 @@
     "cy:demo": "cypress run --config-file cypress.demo.config.js",
     "test:e2e": "npm run derle && start-server-and-test sunucu http://localhost:8094/demo/ cy:run",
     "demo:video": "npm run derle && start-server-and-test sunucu:video http://localhost:8095/demo/ cy:demo",
-    "sunucu:video": "node araclar/sunucu.mjs --port=8095 --gecikme=1500"
+    "sunucu:video": "node araclar/sunucu.mjs --port=8095 --gecikme=1500",
+    "demo:youtube": "npm run derle && start-server-and-test sunucu:video http://localhost:8095/demo/ cy:youtube",
+    "cy:youtube": "cypress run --browser chrome --config-file cypress.youtube.config.js"
   }
 }
