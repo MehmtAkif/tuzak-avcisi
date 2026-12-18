@@ -16,7 +16,7 @@ YZM301 Yazılım Gerçekleme ve Test — Ödev 4 · MehmtAkif · 241478037
 | ![Sayfada göster](docs/vurgu.png) | ![Gizli talimatlar](docs/enjeksiyon.png) |
 | Alıntı doğrulanıp sözleşmede vurgulanıyor | 7 gizli talimat modele gitmedi, raporda ayrı listelendi |
 
-**Demo videosu (66 sn, Cypress kaydı):** [`docs/demo.mp4`](docs/demo.mp4). Videoda önce mutlu yol, sonra dürüst belirsizlik anları var: enjeksiyon, kısmi sağlayıcı hatası ve sözleşme olmayan sayfa.
+**Demo videosu (YouTube, 72 sn, 1920x1080):** https://youtu.be/tvmuJE-HfNQ · depodaki kopya (66 sn, Cypress kaydı): [`docs/demo.mp4`](docs/demo.mp4). Videoda önce mutlu yol, sonra dürüst belirsizlik anları var: enjeksiyon, kısmi sağlayıcı hatası ve sözleşme olmayan sayfa.
 
 ---
 
